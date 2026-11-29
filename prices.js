@@ -32,6 +32,14 @@ function getInkPrice(ink) {
   // ── Platinum Carbon Black £2.00 ───────────────────────
   if (brand.includes('platinum')) return 2.00;
 
+  // ── Diamine Forever pigment inks (£14.50 per 50ml) £1.25 ──
+  if (id.startsWith('diamine-forever-') || id.startsWith('cult-pens-diamine-forever-')) return 1.25;
+
+  // ── Diamine Shimmering (£11.50 per 50ml) and Deadly Nightshade (Cult Pens shimmer, £13 per 50ml) £1.00 ──
+  if (['diamine-caramel-sparkle', 'diamine-cocoa-shimmer', 'diamine-spearmint-diva',
+       'diamine-peacock-flare', 'diamine-pink-champagne', 'diamine-deadly-nightshade',
+       'cult-pens-diamine-deadly-nightshade'].indexOf(id) !== -1) return 1.00;
+
   // ── Cult Pens x Diamine exclusives: Autumn Tones shimmer (50ml) £1.00, others 75p ──
   if (brand.includes('cult pens')) return ink.shimmer === true ? 1.00 : 0.75;
 
@@ -161,6 +169,10 @@ function getInkPrice(ink) {
 
   // ── Pelikan 4001 and Rohrer & Klingner 50p ────────────
   if (brand === 'pelikan' || brand.includes('rohrer')) return 0.50;
+
+  // ── Van Dieman's: Encore £4.00 (Pure Pens £20 per 30ml), everything else £2.25 (£10 per 30ml) ──
+  if ((brand.includes('van dieman') || id.startsWith('van-diemans')) && id.includes('encore')) return 4.00;
+  if (brand.includes('van dieman') || id.startsWith('van-diemans')) return 2.25;
 
   // ── Anything else £1.75 ───────────────────────────────
   return 1.75;
