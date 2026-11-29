@@ -13,8 +13,11 @@ further down.
 
 ### Diamine (18)
 
-`prices.js` doesn't have the £1.00 Shimmering/Deadly Nightshade or £1.25 Forever prices
-yet (it would give 60p and 50p). Add rules for them when these go live.
+`prices.js` prices these by id, so use these ids when they go live:
+- Forever inks (£1.25): `diamine-forever-` + colour, e.g. `diamine-forever-red-ochre`.
+- Shimmering inks and Deadly Nightshade (£1.00): `diamine-caramel-sparkle`,
+  `diamine-cocoa-shimmer`, `diamine-spearmint-diva`, `diamine-peacock-flare`,
+  `diamine-pink-champagne`, `diamine-deadly-nightshade`.
 
 | Swatch | Ink | Vials | Price per 2ml | Order |
 |---|---|---|---|---|

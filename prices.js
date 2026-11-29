@@ -32,6 +32,14 @@ function getInkPrice(ink) {
   // ── Platinum Carbon Black £2.00 ───────────────────────
   if (brand.includes('platinum')) return 2.00;
 
+  // ── Diamine Forever pigment inks (£14.50 per 50ml) £1.25 ──
+  if (id.startsWith('diamine-forever-') || id.startsWith('cult-pens-diamine-forever-')) return 1.25;
+
+  // ── Diamine Shimmering (£11.50 per 50ml) and Deadly Nightshade (Cult Pens shimmer, £13 per 50ml) £1.00 ──
+  if (['diamine-caramel-sparkle', 'diamine-cocoa-shimmer', 'diamine-spearmint-diva',
+       'diamine-peacock-flare', 'diamine-pink-champagne', 'diamine-deadly-nightshade',
+       'cult-pens-diamine-deadly-nightshade'].indexOf(id) !== -1) return 1.00;
+
   // ── Cult Pens x Diamine exclusives: Autumn Tones shimmer (50ml) £1.00, others 75p ──
   if (brand.includes('cult pens')) return ink.shimmer === true ? 1.00 : 0.75;
 
