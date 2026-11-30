@@ -15171,5 +15171,2348 @@ const INKS = [
     ],
     "image": "images/teranishi-traveling-sepia.jpg",
     "stock": 16
+  },
+  {
+    "id": "diamine-taj-mahal",
+    "brand": "Diamine",
+    "name": "Taj Mahal",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue"
+    ],
+    "colorPrimary": "#0a1a84",
+    "colorDark": "#060e76",
+    "tagline": "A bright royal blue.",
+    "description": "Taj Mahal is from the Cult Pens Wonders of the World collection by Diamine - a vivid, saturated royal blue with soft shading in wetter strokes. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright royal blue with soft shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Deeper and steadier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/diamine-taj-mahal.jpg",
+    "stock": 32
+  },
+  {
+    "id": "diamine-machu-picchu",
+    "brand": "Diamine",
+    "name": "Machu Picchu",
+    "added": "2026-11-30",
+    "colours": [
+      "Green",
+      "Yellow"
+    ],
+    "colorPrimary": "#87a020",
+    "colorDark": "#6b851e",
+    "tagline": "A fresh lime-to-moss green.",
+    "description": "Machu Picchu is from the Cult Pens Wonders of the World collection by Diamine - a lively yellow-green that pools to a mossy olive, like terraces on an Andean hillside. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Lime green shading to moss."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier and more olive on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broader nibs show the shading best."
+      }
+    ],
+    "image": "images/diamine-machu-picchu.jpg",
+    "stock": 32
+  },
+  {
+    "id": "diamine-sand-between-your-toes",
+    "brand": "Diamine",
+    "name": "Sand Between Your Toes",
+    "added": "2026-11-30",
+    "colours": [
+      "Yellow",
+      "Brown"
+    ],
+    "colorPrimary": "#d5b069",
+    "colorDark": "#c7a458",
+    "tagline": "A warm, sandy gold.",
+    "description": "Sand Between Your Toes is from the Cult Pens summer range by Diamine - a soft sandy gold-brown that shades from pale beach sand to a deeper golden tan. 30ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Sandy gold with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter and softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "A broad or wet nib keeps it readable."
+      }
+    ],
+    "image": "images/diamine-sand-between-your-toes.jpg",
+    "stock": 12
+  },
+  {
+    "id": "diamine-scribble-purple",
+    "brand": "Diamine",
+    "name": "Scribble Purple",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Black"
+    ],
+    "colorPrimary": "#201017",
+    "colorDark": "#0e081d",
+    "tagline": "A deep purple that's almost black.",
+    "description": "Scribble Purple is a very dark purple - near-black in a fine nib, with violet showing where the ink pools. Serious enough for everyday writing. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Purple-black with violet at the edges."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/diamine-scribble-purple.jpg",
+    "stock": 32
+  },
+  {
+    "id": "diamine-caramel-sparkle",
+    "shimmer": true,
+    "brand": "Diamine",
+    "name": "Caramel Sparkle",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange",
+      "Brown"
+    ],
+    "colorPrimary": "#d35d33",
+    "colorDark": "#b12c1d",
+    "tagline": "A warm caramel orange with shimmer.",
+    "description": "Caramel Sparkle is a bright, warm caramel orange with shimmer through it - like toffee catching the light. Diamine's Shimmering inks carry fine shimmer particles - give the vial a gentle roll before filling. 50ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Caramel orange with visible shimmer."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Warmer on textured paper; shimmer shows less."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs carry the shimmer best."
+      }
+    ],
+    "image": "images/diamine-caramel-sparkle.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-cocoa-shimmer",
+    "shimmer": true,
+    "brand": "Diamine",
+    "name": "Cocoa Shimmer",
+    "added": "2026-11-30",
+    "colours": [
+      "Brown"
+    ],
+    "colorPrimary": "#6a251e",
+    "colorDark": "#521d18",
+    "tagline": "A rich cocoa brown with shimmer.",
+    "description": "Cocoa Shimmer is a deep chocolate brown with shimmer that glints in heavier strokes. Diamine's Shimmering inks carry fine shimmer particles - give the vial a gentle roll before filling. 50ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Rich brown with shimmer in heavier strokes."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs carry the shimmer best."
+      }
+    ],
+    "image": "images/diamine-cocoa-shimmer.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-spearmint-diva",
+    "shimmer": true,
+    "brand": "Diamine",
+    "name": "Spearmint Diva",
+    "added": "2026-11-30",
+    "colours": [
+      "Green",
+      "Teal"
+    ],
+    "colorPrimary": "#26a682",
+    "colorDark": "#1d9772",
+    "tagline": "A cool mint green with shimmer.",
+    "description": "Spearmint Diva is a bright, cool spearmint green with shimmer - fresh and playful. Diamine's Shimmering inks carry fine shimmer particles - give the vial a gentle roll before filling. 50ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Mint green with shimmer."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs carry the shimmer best."
+      }
+    ],
+    "image": "images/diamine-spearmint-diva.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-peacock-flare",
+    "shimmer": true,
+    "brand": "Diamine",
+    "name": "Peacock Flare",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Green"
+    ],
+    "colorPrimary": "#145f5c",
+    "colorDark": "#0d484d",
+    "tagline": "A deep peacock teal with shimmer.",
+    "description": "Peacock Flare is a deep blue-green teal, like a peacock's tail feathers, with shimmer through it. Diamine's Shimmering inks carry fine shimmer particles - give the vial a gentle roll before filling. 50ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep teal with shimmer and shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs carry the shimmer best."
+      }
+    ],
+    "image": "images/diamine-peacock-flare.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-pink-champagne",
+    "shimmer": true,
+    "brand": "Diamine",
+    "name": "Pink Champagne",
+    "added": "2026-11-30",
+    "colours": [
+      "Pink",
+      "Red"
+    ],
+    "colorPrimary": "#ec464c",
+    "colorDark": "#dc3e42",
+    "tagline": "A coral pink with shimmer.",
+    "description": "Pink Champagne is a bright coral-pink with shimmer - celebratory and fun. Diamine's Shimmering inks carry fine shimmer particles - give the vial a gentle roll before filling. 50ml bottles. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Coral pink with shimmer."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs carry the shimmer best."
+      }
+    ],
+    "image": "images/diamine-pink-champagne.jpg",
+    "stock": 20
+  },
+  {
+    "id": "cult-pens-diamine-deadly-nightshade",
+    "shimmer": true,
+    "brand": "Cult Pens x Diamine",
+    "name": "Deadly Nightshade",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Green"
+    ],
+    "colorPrimary": "#4a4c24",
+    "colorDark": "#41461d",
+    "tagline": "A dark purple with a green edge and shimmer.",
+    "description": "Deadly Nightshade is a Cult Pens exclusive made by Diamine - a dusky purple that separates to green at the edges, with shimmer through it, like the poisonous belladonna berry and its leaves. Give the vial a gentle roll before filling. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dusky purple with green edges and shimmer."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker and more muted on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Medium and broad nibs show the green edge and shimmer best."
+      }
+    ],
+    "image": "images/cult-pens-diamine-deadly-nightshade.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-wild-strawberry",
+    "brand": "Diamine",
+    "name": "Wild Strawberry",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Pink"
+    ],
+    "colorPrimary": "#e9221d",
+    "colorDark": "#e11e15",
+    "tagline": "A bright, juicy strawberry red.",
+    "description": "Wild Strawberry is a vivid pinkish red - bright and cheerful, and great for marking up or adding a pop of colour. Diamine is a Liverpool ink maker, making fountain pen ink since 1864.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright strawberry red with light shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Slightly deeper on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/diamine-wild-strawberry.jpg",
+    "stock": 32
+  },
+  {
+    "id": "diamine-forever-raven",
+    "brand": "Diamine",
+    "name": "Forever Raven",
+    "added": "2026-11-30",
+    "colours": [
+      "Black"
+    ],
+    "colorPrimary": "#1d1816",
+    "colorDark": "#0c0b0c",
+    "tagline": "A permanent pigment black.",
+    "description": "Raven is a deep, dense black from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 1,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Solid black with crisp lines."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Stays crisp on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-raven.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-blue-indigo",
+    "brand": "Diamine",
+    "name": "Forever Blue Indigo",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue"
+    ],
+    "colorPrimary": "#293f7e",
+    "colorDark": "#1f2d6d",
+    "tagline": "A permanent pigment indigo blue.",
+    "description": "Blue Indigo is a mid indigo blue from Diamine's Forever range, with gentle shading. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Indigo blue with gentle shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-blue-indigo.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-butterscotch",
+    "brand": "Diamine",
+    "name": "Forever Butterscotch",
+    "added": "2026-11-30",
+    "colours": [
+      "Brown",
+      "Orange"
+    ],
+    "colorPrimary": "#9d4b23",
+    "colorDark": "#833217",
+    "tagline": "A permanent pigment golden brown.",
+    "description": "Butterscotch is a warm golden brown with strong shading, from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Golden brown with strong shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-butterscotch.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-amazonia",
+    "brand": "Diamine",
+    "name": "Forever Amazonia",
+    "added": "2026-11-30",
+    "colours": [
+      "Green"
+    ],
+    "colorPrimary": "#22671d",
+    "colorDark": "#155116",
+    "tagline": "A permanent pigment rainforest green.",
+    "description": "Amazonia is a rich leafy green with shading, from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Leafy green with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-amazonia.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-honey-pot",
+    "brand": "Diamine",
+    "name": "Forever Honey Pot",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange",
+      "Yellow"
+    ],
+    "colorPrimary": "#ee5a1b",
+    "colorDark": "#ea3e10",
+    "tagline": "A permanent pigment honey orange.",
+    "description": "Honey Pot is a bright, warm orange that shades towards gold, from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Honey orange shading to gold."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-honey-pot.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-red-ochre",
+    "brand": "Diamine",
+    "name": "Forever Red Ochre",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Brown"
+    ],
+    "colorPrimary": "#872b29",
+    "colorDark": "#651211",
+    "tagline": "A permanent pigment earthy red.",
+    "description": "Red Ochre is a deep, earthy brick red, like the natural pigment it's named after, from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Brick red with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-red-ochre.jpg",
+    "stock": 20
+  },
+  {
+    "id": "diamine-forever-smoky-mauve",
+    "brand": "Diamine",
+    "name": "Forever Smoky Mauve",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Grey"
+    ],
+    "colorPrimary": "#78596c",
+    "colorDark": "#3d1f2e",
+    "tagline": "A permanent pigment smoky mauve.",
+    "description": "Smoky Mauve is a muted greyish purple with lots of shading, from Diamine's Forever range. Diamine Forever is a permanent pigment ink: once dry it's water-resistant and lightfast, so it suits journals, documents and line work under watercolour. Pigment inks need a little more care - use a pen you can flush easily and don't leave it inked and unused for long. 50ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "High",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Smoky mauve with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Greyer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Best in a pen you clean regularly."
+      }
+    ],
+    "image": "images/diamine-forever-smoky-mauve.jpg",
+    "stock": 20
+  },
+  {
+    "id": "robert-oster-ten",
+    "brand": "Robert Oster",
+    "name": "Ten",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "colorPrimary": "#385c72",
+    "colorDark": "#264e64",
+    "tagline": "A soft blue-teal for Robert Oster's tenth birthday.",
+    "description": "Ten was made for Robert Oster's 10th anniversary - a soft, dusty blue-teal with plenty of shading. Robert Oster inks are handmade in Australia.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Very well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dusty blue-teal with plenty of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Greyer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/robert-oster-ten.jpg",
+    "stock": 20
+  },
+  {
+    "id": "jherbin-gris-galet",
+    "brand": "J.Herbin",
+    "name": "Gris Galet",
+    "added": "2026-11-30",
+    "colours": [
+      "Grey",
+      "Blue"
+    ],
+    "colorPrimary": "#465557",
+    "colorDark": "#334249",
+    "tagline": "A cool pebble grey.",
+    "description": "Gris Galet ('pebble grey') is a cool blue-grey with soft shading, like a wet beach pebble. J. Herbin is a French ink maker founded in 1670, known for natural, well-behaved inks in their classic 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Cool blue-grey with soft shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "A wetter or broader nib keeps it readable."
+      }
+    ],
+    "image": "images/jherbin-gris-galet.jpg",
+    "stock": 12
+  },
+  {
+    "id": "jherbin-terre-de-feu",
+    "brand": "J.Herbin",
+    "name": "Terre de Feu",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Brown"
+    ],
+    "colorPrimary": "#7b3a3c",
+    "colorDark": "#792f32",
+    "tagline": "A burnt red-brown, the colour of fired earth.",
+    "description": "Terre de Feu ('land of fire') is a warm, burnt red-brown with gentle shading. J. Herbin is a French ink maker founded in 1670, known for natural, well-behaved inks in their classic 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Burnt red-brown with gentle shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/jherbin-terre-de-feu.jpg",
+    "stock": 12
+  },
+  {
+    "id": "dominant-industry-midnight",
+    "brand": "Dominant Industry",
+    "name": "Midnight",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Purple"
+    ],
+    "colorPrimary": "#3c3c67",
+    "colorDark": "#2a2c4f",
+    "tagline": "A dusky midnight blue-purple.",
+    "description": "Midnight is a Cult Pens limited edition - a deep, muted blue with a purple lean, like the sky long after sunset. Dominant Industry is a South Korean ink maker based in Paju, making inks in small batches. 25ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Muted blue-purple with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/dominant-industry-midnight.jpg",
+    "stock": 10
+  },
+  {
+    "id": "kaweco-ruby-red",
+    "brand": "Kaweco",
+    "name": "Ruby Red",
+    "added": "2026-11-30",
+    "colours": [
+      "Red"
+    ],
+    "colorPrimary": "#dd233a",
+    "colorDark": "#c91c21",
+    "tagline": "A bright, clear ruby red.",
+    "description": "Ruby Red is a strong, cheerful red - clean and easy to read. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Clear ruby red with low shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-ruby-red.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-summer-purple",
+    "brand": "Kaweco",
+    "name": "Summer Purple",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple"
+    ],
+    "colorPrimary": "#6c2c56",
+    "colorDark": "#441833",
+    "tagline": "A rich red-leaning purple.",
+    "description": "Summer Purple is a deep, warm purple with a magenta lean. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Rich purple with low shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-summer-purple.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-sunrise-orange",
+    "brand": "Kaweco",
+    "name": "Sunrise Orange",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange"
+    ],
+    "colorPrimary": "#d64a1a",
+    "colorDark": "#cd4016",
+    "tagline": "A bright, sunny orange.",
+    "description": "Sunrise Orange is a vivid, warm orange - bold enough to read easily. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright orange with low shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-sunrise-orange.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-royal-blue",
+    "brand": "Kaweco",
+    "name": "Royal Blue",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue"
+    ],
+    "colorPrimary": "#3d41bc",
+    "colorDark": "#2d2ead",
+    "tagline": "A classic bright royal blue.",
+    "description": "Royal Blue is a classic, bright royal blue - the everyday school-pen blue done well. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright royal blue with low shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-royal-blue.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-pearl-black",
+    "brand": "Kaweco",
+    "name": "Pearl Black",
+    "added": "2026-11-30",
+    "colours": [
+      "Black"
+    ],
+    "colorPrimary": "#181216",
+    "colorDark": "#110e12",
+    "tagline": "A dependable everyday black.",
+    "description": "Pearl Black is a straightforward, dependable black for everyday writing. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 1,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Solid black."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-pearl-black.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-paradise-blue",
+    "brand": "Kaweco",
+    "name": "Paradise Blue",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "colorPrimary": "#21a4ab",
+    "colorDark": "#158596",
+    "tagline": "A bright turquoise.",
+    "description": "Paradise Blue is a bright, tropical turquoise with gentle shading. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright turquoise with gentle shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-paradise-blue.jpg",
+    "stock": 20
+  },
+  {
+    "id": "kaweco-palm-green",
+    "brand": "Kaweco",
+    "name": "Palm Green",
+    "added": "2026-11-30",
+    "colours": [
+      "Green"
+    ],
+    "colorPrimary": "#1a4f1a",
+    "colorDark": "#183e17",
+    "tagline": "A deep, leafy green.",
+    "description": "Palm Green is a rich, deep green - easy to read and easy to live with. Quick drying with no feathering. Kaweco is a German pen maker, founded in 1883.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep green with low shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Clean on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Reliable in any nib."
+      }
+    ],
+    "image": "images/kaweco-palm-green.jpg",
+    "stock": 20
+  },
+  {
+    "id": "teranishi-lady-emerald",
+    "brand": "Teranishi",
+    "name": "Lady Emerald",
+    "added": "2026-11-30",
+    "colours": [
+      "Green"
+    ],
+    "colorPrimary": "#125631",
+    "colorDark": "#163b23",
+    "tagline": "An elegant deep emerald green.",
+    "description": "Lady Emerald is a deep jewel-toned emerald green with shading. Part of Teranishi's Taisho Roman Haikara range (Guitar brand), launched in 2021 for the company's 105th anniversary. 'Haikara' described the stylish, Western-influenced fashions of Japan's Taisho era (1912-1926). Colours shift noticeably with the paper.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Emerald green with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/teranishi-lady-emerald.jpg",
+    "stock": 16
+  },
+  {
+    "id": "teranishi-modern-red",
+    "brand": "Teranishi",
+    "name": "Modern Red",
+    "added": "2026-11-30",
+    "colours": [
+      "Red"
+    ],
+    "colorPrimary": "#b5252c",
+    "colorDark": "#a81f1f",
+    "tagline": "A bold, classic red.",
+    "description": "Modern Red is a confident true red with gentle shading. Part of Teranishi's Taisho Roman Haikara range (Guitar brand), launched in 2021 for the company's 105th anniversary. 'Haikara' described the stylish, Western-influenced fashions of Japan's Taisho era (1912-1926). Colours shift noticeably with the paper.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Classic red with gentle shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Deeper on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/teranishi-modern-red.jpg",
+    "stock": 16
+  },
+  {
+    "id": "teranishi-salon-de-violet",
+    "brand": "Teranishi",
+    "name": "Salon de Violet",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Blue"
+    ],
+    "colorPrimary": "#14104d",
+    "colorDark": "#0e0c42",
+    "tagline": "A deep blue-violet.",
+    "description": "Salon de Violet is a deep, inky blue-violet - dark enough for everyday writing. Part of Teranishi's Taisho Roman Haikara range (Guitar brand), launched in 2021 for the company's 105th anniversary. 'Haikara' described the stylish, Western-influenced fashions of Japan's Taisho era (1912-1926). Colours shift noticeably with the paper.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep blue-violet."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/teranishi-salon-de-violet.jpg",
+    "stock": 16
+  },
+  {
+    "id": "lennon-tool-bar-good-spirits",
+    "brand": "Lennon Tool Bar",
+    "name": "Good Spirits",
+    "added": "2026-11-30",
+    "colours": [
+      "Yellow",
+      "Orange"
+    ],
+    "colorPrimary": "#f8ba39",
+    "colorDark": "#e89e29",
+    "tagline": "A warm golden yellow.",
+    "description": "Good Spirits (#808) is from Lennon Tool Bar's Magic Fortune Teller Shop series - a bright, warm golden yellow with plenty of shading. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Golden yellow with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad or wet nibs keep it readable."
+      }
+    ],
+    "image": "images/lennon-tool-bar-good-spirits.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-sun-moon-lake-ruby",
+    "brand": "Lennon Tool Bar",
+    "name": "Sun Moon Lake Ruby",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange",
+      "Red"
+    ],
+    "colorPrimary": "#d07453",
+    "colorDark": "#ba593e",
+    "tagline": "A warm red-orange, like ruby black tea.",
+    "description": "Sun Moon Lake Ruby is from Lennon Tool Bar's Taiwan Tea series (#1) - a warm, coppery red-orange inspired by the ruby black tea grown around Sun Moon Lake. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Coppery red-orange with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/lennon-tool-bar-sun-moon-lake-ruby.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-want",
+    "brand": "Lennon Tool Bar",
+    "name": "Want",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Purple"
+    ],
+    "colorPrimary": "#201249",
+    "colorDark": "#170729",
+    "tagline": "A deep, inky navy-violet.",
+    "description": "Want (#1) is from Lennon Tool Bar's Magic Fortune Teller Shop series - a deep, inky navy with a violet lean. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep navy-violet."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/lennon-tool-bar-want.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-mulled-wine",
+    "brand": "Lennon Tool Bar",
+    "name": "Mulled Wine",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Purple"
+    ],
+    "colorPrimary": "#85394f",
+    "colorDark": "#752c3c",
+    "tagline": "A spiced, dusky berry red.",
+    "description": "Mulled Wine is from Lennon Tool Bar's Winter Tonics in Taiwan series (#4) - a dusky berry red with shading, warm like a winter drink. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dusky berry red with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Deeper on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/lennon-tool-bar-mulled-wine.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-peeled-chilli-pepper",
+    "brand": "Lennon Tool Bar",
+    "name": "Peeled Chilli Pepper",
+    "added": "2026-11-30",
+    "colours": [
+      "Green",
+      "Brown"
+    ],
+    "colorPrimary": "#56492f",
+    "colorDark": "#423521",
+    "tagline": "A muted olive-khaki.",
+    "description": "Peeled Chilli Pepper is from Lennon Tool Bar's Winter Tonics in Taiwan series (#4) - a muted olive-khaki with lots of shading. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Olive-khaki with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/lennon-tool-bar-peeled-chilli-pepper.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-bitter-orange-tea",
+    "brand": "Lennon Tool Bar",
+    "name": "Bitter Orange Tea",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange"
+    ],
+    "colorPrimary": "#cf5424",
+    "colorDark": "#b72519",
+    "tagline": "A vivid marmalade orange.",
+    "description": "Bitter Orange Tea is from Lennon Tool Bar's Taiwan Tea series (#2) - a vivid marmalade orange with strong shading. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Marmalade orange with strong shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/lennon-tool-bar-bitter-orange-tea.jpg",
+    "stock": 12
+  },
+  {
+    "id": "lennon-tool-bar-feng-shi-ye",
+    "brand": "Lennon Tool Bar",
+    "name": "Feng Shi Ye",
+    "added": "2026-11-30",
+    "colours": [
+      "Grey",
+      "Brown"
+    ],
+    "colorPrimary": "#988580",
+    "colorDark": "#725e5b",
+    "tagline": "A soft warm grey.",
+    "description": "Feng Shi Ye is from Lennon Tool Bar's Guardian Beasts series - a soft, warm stone grey with gentle shading, named after the wind lion guardians of Kinmen. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Warm stone grey with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "A wetter nib keeps it readable."
+      }
+    ],
+    "image": "images/lennon-tool-bar-feng-shi-ye.jpg",
+    "stock": 12
+  },
+  {
+    "id": "nagasawa-rokko-green",
+    "brand": "Nagasawa Kobe",
+    "name": "Rokko Green",
+    "added": "2026-11-30",
+    "colours": [
+      "Green"
+    ],
+    "colorPrimary": "#273419",
+    "colorDark": "#1e2410",
+    "tagline": "A deep forest green from Mount Rokko.",
+    "description": "Rokko Green (#1) was the first Kobe INK Monogatari colour - a deep, dark forest green named after Mount Rokko above the city. Nagasawa is a historic stationery shop in Kobe, Japan; its Kobe INK Monogatari ('Kobe ink story') range names each colour after a place or scene around the city. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep forest green with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-rokko-green.jpg",
+    "stock": 22
+  },
+  {
+    "id": "nagasawa-sannomiya-pensee",
+    "brand": "Nagasawa Kobe",
+    "name": "Sannomiya Pensée",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Purple"
+    ],
+    "colorPrimary": "#0e0896",
+    "colorDark": "#070486",
+    "tagline": "A vivid pansy blue-violet.",
+    "description": "Sannomiya Pensée (#18) is a vivid, saturated blue-violet, named after the pansies (pensées) of Kobe's Sannomiya district. Nagasawa is a historic stationery shop in Kobe, Japan; its Kobe INK Monogatari ('Kobe ink story') range names each colour after a place or scene around the city. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Vivid blue-violet with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Deeper on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-sannomiya-pensee.jpg",
+    "stock": 22
+  },
+  {
+    "id": "nagasawa-nunobiki-lavender",
+    "brand": "Nagasawa Kobe",
+    "name": "Nunobiki Lavender",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Purple"
+    ],
+    "colorPrimary": "#2d21c9",
+    "colorDark": "#2219c1",
+    "tagline": "A bright lavender blue.",
+    "description": "Nunobiki Lavender (#62) is a bright, electric blue-lavender named after the Nunobiki herb gardens above Kobe. Nagasawa is a historic stationery shop in Kobe, Japan; its Kobe INK Monogatari ('Kobe ink story') range names each colour after a place or scene around the city. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright lavender blue."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-nunobiki-lavender.jpg",
+    "stock": 22
+  },
+  {
+    "id": "nagasawa-yuhobika-blue",
+    "brand": "Nagasawa Kobe",
+    "name": "Yuhobika Blue",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "colorPrimary": "#223a48",
+    "colorDark": "#1e2e3d",
+    "tagline": "A deep, muted teal blue.",
+    "description": "Yuhobika Blue is a deep, muted teal blue with shading. A Nagasawa Kobe special colour, made in a limited run outside the numbered range. Nagasawa is a historic stationery shop in Kobe, Japan. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Muted teal blue with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-yuhobika-blue.jpg",
+    "stock": 22
+  },
+  {
+    "id": "nagasawa-akane-gumo",
+    "brand": "Nagasawa Kobe",
+    "name": "Akane-gumo",
+    "added": "2026-11-30",
+    "colours": [
+      "Pink",
+      "Red"
+    ],
+    "colorPrimary": "#aa4756",
+    "colorDark": "#9a3b40",
+    "tagline": "A dusky rose, like clouds at sunset.",
+    "description": "Akane-gumo ('madder-red clouds', subtitled 'Anohi-no-yuuyake' - 'the sunset of that day') is a dusky rose-red with shading. A Nagasawa Kobe special colour, made in a limited run outside the numbered range. Nagasawa is a historic stationery shop in Kobe, Japan. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dusky rose with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-akane-gumo.jpg",
+    "stock": 22
+  },
+  {
+    "id": "nagasawa-wine-sauce",
+    "brand": "Nagasawa Kobe",
+    "name": "Chinbotsu-sen Wine Sauce",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Purple",
+      "Brown"
+    ],
+    "colorPrimary": "#683b49",
+    "colorDark": "#572c36",
+    "tagline": "A deep, plummy wine brown.",
+    "description": "Chinbotsu-sen Wine Sauce is a deep plum-brown with shading, like a rich red-wine sauce. A Nagasawa Kobe special colour, made in a limited run outside the numbered range. Nagasawa is a historic stationery shop in Kobe, Japan. 50ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Plum-brown with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/nagasawa-wine-sauce.jpg",
+    "stock": 44
+  },
+  {
+    "id": "sailor-shikori-sasabune",
+    "brand": "Sailor",
+    "name": "Shikiori Sasabune",
+    "added": "2026-11-30",
+    "colours": [
+      "Green"
+    ],
+    "colorPrimary": "#598d49",
+    "colorDark": "#427b30",
+    "tagline": "A fresh bamboo-leaf green.",
+    "description": "Sasabune (a little boat folded from a bamboo leaf) is a fresh mid green with shading. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Fresh green with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/sailor-shikori-sasabune.jpg",
+    "stock": 8
+  },
+  {
+    "id": "sailor-shikori-doyou",
+    "brand": "Sailor",
+    "name": "Shikiori Doyou",
+    "added": "2026-11-30",
+    "colours": [
+      "Black",
+      "Brown"
+    ],
+    "colorPrimary": "#231f28",
+    "colorDark": "#1a1820",
+    "tagline": "A very dark smoky brown.",
+    "description": "Doyou - the hottest days of midsummer - is a very dark, smoky brown that reads almost black. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dark smoky brown, almost black."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/sailor-shikori-doyou.jpg",
+    "stock": 8
+  },
+  {
+    "id": "sailor-shikori-sakuramori",
+    "brand": "Sailor",
+    "name": "Shikiori Sakuramori",
+    "added": "2026-11-30",
+    "colours": [
+      "Pink"
+    ],
+    "colorPrimary": "#ef5884",
+    "colorDark": "#da4256",
+    "tagline": "A bright cherry-blossom pink.",
+    "description": "Sakuramori - the guardian of the cherry trees - is a bright, clear pink with shading. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Bright pink with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/sailor-shikori-sakuramori.jpg",
+    "stock": 8
+  },
+  {
+    "id": "sailor-shikori-yamadori",
+    "brand": "Sailor",
+    "name": "Shikiori Yamadori",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Blue"
+    ],
+    "colorPrimary": "#2b5b63",
+    "colorDark": "#2f424f",
+    "tagline": "A deep, moody teal.",
+    "description": "Yamadori (the copper pheasant) is a deep teal that shades darker where it pools. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep teal with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/sailor-shikori-yamadori.jpg",
+    "stock": 8
+  },
+  {
+    "id": "sailor-shikori-wakauguisu",
+    "brand": "Sailor",
+    "name": "Shikiori Wakauguisu",
+    "added": "2026-11-30",
+    "colours": [
+      "Green",
+      "Yellow"
+    ],
+    "colorPrimary": "#516c23",
+    "colorDark": "#375516",
+    "tagline": "A spring olive green.",
+    "description": "Wakauguisu - the young bush warbler, a herald of spring - is an olive green with lots of shading. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Olive green with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Earthier on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the shading best."
+      }
+    ],
+    "image": "images/sailor-shikori-wakauguisu.jpg",
+    "stock": 16
+  },
+  {
+    "id": "sailor-shikori-shigure",
+    "brand": "Sailor",
+    "name": "Shikiori Shigure",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple"
+    ],
+    "colorPrimary": "#2e1536",
+    "colorDark": "#240e1d",
+    "tagline": "A deep purple, like late-autumn rain.",
+    "description": "Shigure - the passing showers of late autumn - is a deep, dark purple with shading. Shikiori - 'weaving the four seasons' - inks come in 20ml bottles and shade and change as they dry. Sailor is a Japanese pen and ink maker founded in 1911.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Fast (5–10 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Cream or white paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep purple with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/sailor-shikori-shigure.jpg",
+    "stock": 8
+  },
+  {
+    "id": "vinta-sirena-1952",
+    "brand": "Vinta",
+    "name": "Sirena 1952",
+    "added": "2026-11-30",
+    "colours": [
+      "Teal",
+      "Green"
+    ],
+    "colorPrimary": "#7d989c",
+    "colorDark": "#5d868a",
+    "tagline": "A soft mermaid green.",
+    "description": "Sirena 1952 (Mermaid Green) is a soft, watery sea green with lots of shading - 'sirena' is the mermaid of Philippine folklore. Vinta is a Filipino ink maker that names each colour after a piece of Philippine history, language or culture, and donates to Teach for the Philippines for every bottle sold. 30ml bottles.",
+    "properties": {
+      "shading": 4,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Soft sea green with lots of shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "A wetter nib keeps it readable."
+      }
+    ],
+    "image": "images/vinta-sirena-1952.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-cherry-blossom-dream",
+    "brand": "Van Dieman's",
+    "name": "Cherry Blossom Dream",
+    "added": "2026-11-30",
+    "colours": [
+      "Pink"
+    ],
+    "colorPrimary": "#f06391",
+    "colorDark": "#dc6188",
+    "tagline": "A sweet, soft cherry-blossom pink.",
+    "description": "Cherry Blossom Dream is from Van Dieman's Night collection - a soft, sweet pink with gentle shading. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Soft pink with gentle shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Lighter on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "A wetter nib keeps it readable."
+      }
+    ],
+    "image": "images/van-diemans-cherry-blossom-dream.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-bass-strait",
+    "brand": "Van Dieman's",
+    "name": "Bass Strait",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue"
+    ],
+    "colorPrimary": "#0923a0",
+    "colorDark": "#0e0d76",
+    "tagline": "A deep, bright ocean blue.",
+    "description": "Bass Strait is from Van Dieman's Tasmania collection - a deep, saturated ocean blue, named after the sea between Tasmania and mainland Australia. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Ocean blue with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-bass-strait.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-bonfire-night",
+    "brand": "Van Dieman's",
+    "name": "Bonfire Night",
+    "added": "2026-11-30",
+    "colours": [
+      "Orange",
+      "Red"
+    ],
+    "colorPrimary": "#dd3f17",
+    "colorDark": "#c63c1c",
+    "tagline": "A blazing red-orange.",
+    "description": "Bonfire Night is from Van Dieman's Night collection - a blazing red-orange with shading. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Blazing red-orange with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Deeper on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-bonfire-night.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-bioluminescence",
+    "brand": "Van Dieman's",
+    "name": "Bioluminescence",
+    "added": "2026-11-30",
+    "colours": [
+      "Black",
+      "Blue"
+    ],
+    "colorPrimary": "#2d1121",
+    "colorDark": "#1a0e1d",
+    "tagline": "A dark ink with a glowing blue edge.",
+    "description": "Bioluminescence is from Van Dieman's Underwater collection - a very dark, nearly black ink with deep blue and red tones, like a night sea lit by glowing plankton. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Dark with blue and red tones."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the colour shifts best."
+      }
+    ],
+    "image": "images/van-diemans-bioluminescence.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-tamar-pinot-noir",
+    "brand": "Van Dieman's",
+    "name": "Tamar Pinot Noir",
+    "added": "2026-11-30",
+    "colours": [
+      "Red",
+      "Purple"
+    ],
+    "colorPrimary": "#611914",
+    "colorDark": "#48170a",
+    "tagline": "A deep pinot noir red.",
+    "description": "Tamar Pinot Noir is from Van Dieman's Tasmania collection - a deep wine red, named for the pinot noir grown in the Tamar Valley. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White or cream paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep wine red with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-tamar-pinot-noir.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-royal-starfish",
+    "brand": "Van Dieman's",
+    "name": "Royal Starfish",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Purple"
+    ],
+    "colorPrimary": "#11175b",
+    "colorDark": "#0b1255",
+    "tagline": "A deep royal blue-violet.",
+    "description": "Royal Starfish is from Van Dieman's Underwater collection - a deep, rich royal blue with a violet lean. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Rich blue-violet with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-royal-starfish.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-twilight-mist",
+    "brand": "Van Dieman's",
+    "name": "Twilight Mist",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Blue"
+    ],
+    "colorPrimary": "#5554b7",
+    "colorDark": "#4b47ac",
+    "tagline": "A soft periwinkle purple.",
+    "description": "Twilight Mist is from Van Dieman's Night collection - a soft periwinkle blue-purple with shading. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Periwinkle purple with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-twilight-mist.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-dawn",
+    "brand": "Van Dieman's",
+    "name": "Dawn",
+    "added": "2026-11-30",
+    "colours": [
+      "Pink",
+      "Red"
+    ],
+    "colorPrimary": "#f1195d",
+    "colorDark": "#ec193e",
+    "tagline": "A vivid sunrise pink.",
+    "description": "Dawn is from Van Dieman's Night collection - a vivid hot pink, like the first light of morning. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Vivid pink with shading."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Softer on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-dawn.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-madam-butterfly",
+    "brand": "Van Dieman's",
+    "name": "Madam Butterfly",
+    "added": "2026-11-30",
+    "colours": [
+      "Blue",
+      "Black"
+    ],
+    "colorPrimary": "#171f3c",
+    "colorDark": "#0d162c",
+    "tagline": "A deep midnight navy.",
+    "description": "Madam Butterfly is from Van Dieman's Encore collection, named after the opera - a deep midnight navy, close to blue-black. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 2,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "Any paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Midnight navy."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Comfortable in any nib."
+      }
+    ],
+    "image": "images/van-diemans-madam-butterfly.jpg",
+    "stock": 12
+  },
+  {
+    "id": "van-diemans-standing-ovation",
+    "brand": "Van Dieman's",
+    "name": "Standing Ovation",
+    "added": "2026-11-30",
+    "colours": [
+      "Purple",
+      "Green"
+    ],
+    "colorPrimary": "#472338",
+    "colorDark": "#2a1b15",
+    "tagline": "A dramatic purple with a green edge.",
+    "description": "Standing Ovation is from Van Dieman's Encore collection - a dramatic deep purple that shows green at the edges of heavy strokes. Van Dieman's is a Tasmanian ink maker, with collections inspired by Tasmania's landscapes, seas and night skies. 30ml bottles.",
+    "properties": {
+      "shading": 3,
+      "sheen": 0,
+      "dryTime": "Medium (10–20 sec)",
+      "waterResistance": "Low",
+      "lubrication": "Well-lubricated",
+      "bestOn": "White paper"
+    },
+    "tastingNotes": [
+      {
+        "title": "On smooth paper",
+        "body": "Deep purple with green edges."
+      },
+      {
+        "title": "On textured paper",
+        "body": "Darker on textured paper."
+      },
+      {
+        "title": "Nib behaviour",
+        "body": "Broad nibs show the green edge best."
+      }
+    ],
+    "image": "images/van-diemans-standing-ovation.jpg",
+    "stock": 12
   }
 ];

@@ -49,6 +49,12 @@ function getInkPrice(ink) {
   if (id === 'diamine-oh-betty') return 0.65;
   if (id === 'diamine-blue-monday') return 0.90;
 
+  // ── Diamine Forever permanent pigment (£14.50 per 50ml) £1.25 ──
+  if (id.startsWith('diamine-forever-')) return 1.25;
+  // ── Diamine Shimmering (£11.50 per 50ml) £1.00 ──
+  if (['diamine-caramel-sparkle', 'diamine-cocoa-shimmer', 'diamine-spearmint-diva',
+       'diamine-peacock-flare', 'diamine-pink-champagne'].indexOf(id) !== -1) return 1.00;
+
   // ── Diamine: shimmer 60p, everything else 50p ─────────
   if (brand === 'diamine') return ink.shimmer === true ? 0.60 : 0.50;
 
@@ -106,6 +112,11 @@ function getInkPrice(ink) {
 
   // ── Dominant Industry: Pearl/shimmer £2.25, standard £2.00 ──
   if (brand.includes('dominant industry')) return ink.shimmer === true ? 2.25 : 2.00;
+
+  // ── Van Dieman's: Encore £4.00, everything else £2.50 ──
+  if (brand.includes('van dieman') || id.startsWith('van-diemans')) {
+    return ['van-diemans-madam-butterfly', 'van-diemans-standing-ovation'].indexOf(id) !== -1 ? 4.00 : 2.50;
+  }
 
   // ── Vinta £3.00 ───────────────────────────────────────
   if (brand.includes('vinta')) return 3.00;

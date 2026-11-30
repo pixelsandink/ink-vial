@@ -2338,5 +2338,315 @@
     "brand": "Ink Vial",
     "price": 6,
     "type": "accessory"
+  },
+  "diamine-taj-mahal": {
+    "name": "Taj Mahal",
+    "brand": "Diamine",
+    "price": 0.5
+  },
+  "diamine-machu-picchu": {
+    "name": "Machu Picchu",
+    "brand": "Diamine",
+    "price": 0.5
+  },
+  "diamine-sand-between-your-toes": {
+    "name": "Sand Between Your Toes",
+    "brand": "Diamine",
+    "price": 0.5
+  },
+  "diamine-scribble-purple": {
+    "name": "Scribble Purple",
+    "brand": "Diamine",
+    "price": 0.5
+  },
+  "diamine-caramel-sparkle": {
+    "name": "Caramel Sparkle",
+    "brand": "Diamine",
+    "price": 1
+  },
+  "diamine-cocoa-shimmer": {
+    "name": "Cocoa Shimmer",
+    "brand": "Diamine",
+    "price": 1
+  },
+  "diamine-spearmint-diva": {
+    "name": "Spearmint Diva",
+    "brand": "Diamine",
+    "price": 1
+  },
+  "diamine-peacock-flare": {
+    "name": "Peacock Flare",
+    "brand": "Diamine",
+    "price": 1
+  },
+  "diamine-pink-champagne": {
+    "name": "Pink Champagne",
+    "brand": "Diamine",
+    "price": 1
+  },
+  "cult-pens-diamine-deadly-nightshade": {
+    "name": "Deadly Nightshade",
+    "brand": "Cult Pens x Diamine",
+    "price": 1
+  },
+  "diamine-wild-strawberry": {
+    "name": "Wild Strawberry",
+    "brand": "Diamine",
+    "price": 0.5
+  },
+  "diamine-forever-raven": {
+    "name": "Forever Raven",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-blue-indigo": {
+    "name": "Forever Blue Indigo",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-butterscotch": {
+    "name": "Forever Butterscotch",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-amazonia": {
+    "name": "Forever Amazonia",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-honey-pot": {
+    "name": "Forever Honey Pot",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-red-ochre": {
+    "name": "Forever Red Ochre",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "diamine-forever-smoky-mauve": {
+    "name": "Forever Smoky Mauve",
+    "brand": "Diamine",
+    "price": 1.25
+  },
+  "robert-oster-ten": {
+    "name": "Ten",
+    "brand": "Robert Oster",
+    "price": 2.75
+  },
+  "jherbin-gris-galet": {
+    "name": "Gris Galet",
+    "brand": "J.Herbin",
+    "price": 2.5
+  },
+  "jherbin-terre-de-feu": {
+    "name": "Terre de Feu",
+    "brand": "J.Herbin",
+    "price": 2.5
+  },
+  "dominant-industry-midnight": {
+    "name": "Midnight",
+    "brand": "Dominant Industry",
+    "price": 2
+  },
+  "kaweco-ruby-red": {
+    "name": "Ruby Red",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-summer-purple": {
+    "name": "Summer Purple",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-sunrise-orange": {
+    "name": "Sunrise Orange",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-royal-blue": {
+    "name": "Royal Blue",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-pearl-black": {
+    "name": "Pearl Black",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-paradise-blue": {
+    "name": "Paradise Blue",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "kaweco-palm-green": {
+    "name": "Palm Green",
+    "brand": "Kaweco",
+    "price": 2
+  },
+  "teranishi-lady-emerald": {
+    "name": "Lady Emerald",
+    "brand": "Teranishi",
+    "price": 2.25
+  },
+  "teranishi-modern-red": {
+    "name": "Modern Red",
+    "brand": "Teranishi",
+    "price": 2.25
+  },
+  "teranishi-salon-de-violet": {
+    "name": "Salon de Violet",
+    "brand": "Teranishi",
+    "price": 2.25
+  },
+  "lennon-tool-bar-good-spirits": {
+    "name": "Good Spirits",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-sun-moon-lake-ruby": {
+    "name": "Sun Moon Lake Ruby",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-want": {
+    "name": "Want",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-mulled-wine": {
+    "name": "Mulled Wine",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-peeled-chilli-pepper": {
+    "name": "Peeled Chilli Pepper",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-bitter-orange-tea": {
+    "name": "Bitter Orange Tea",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "lennon-tool-bar-feng-shi-ye": {
+    "name": "Feng Shi Ye",
+    "brand": "Lennon Tool Bar",
+    "price": 3
+  },
+  "nagasawa-rokko-green": {
+    "name": "Rokko Green",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "nagasawa-sannomiya-pensee": {
+    "name": "Sannomiya Pensée",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "nagasawa-nunobiki-lavender": {
+    "name": "Nunobiki Lavender",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "nagasawa-yuhobika-blue": {
+    "name": "Yuhobika Blue",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "nagasawa-akane-gumo": {
+    "name": "Akane-gumo",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "nagasawa-wine-sauce": {
+    "name": "Chinbotsu-sen Wine Sauce",
+    "brand": "Nagasawa Kobe",
+    "price": 3.25
+  },
+  "sailor-shikori-sasabune": {
+    "name": "Shikiori Sasabune",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "sailor-shikori-doyou": {
+    "name": "Shikiori Doyou",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "sailor-shikori-sakuramori": {
+    "name": "Shikiori Sakuramori",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "sailor-shikori-yamadori": {
+    "name": "Shikiori Yamadori",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "sailor-shikori-wakauguisu": {
+    "name": "Shikiori Wakauguisu",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "sailor-shikori-shigure": {
+    "name": "Shikiori Shigure",
+    "brand": "Sailor",
+    "price": 2.5
+  },
+  "vinta-sirena-1952": {
+    "name": "Sirena 1952",
+    "brand": "Vinta",
+    "price": 3
+  },
+  "van-diemans-cherry-blossom-dream": {
+    "name": "Cherry Blossom Dream",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-bass-strait": {
+    "name": "Bass Strait",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-bonfire-night": {
+    "name": "Bonfire Night",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-bioluminescence": {
+    "name": "Bioluminescence",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-tamar-pinot-noir": {
+    "name": "Tamar Pinot Noir",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-royal-starfish": {
+    "name": "Royal Starfish",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-twilight-mist": {
+    "name": "Twilight Mist",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-dawn": {
+    "name": "Dawn",
+    "brand": "Van Dieman's",
+    "price": 2.5
+  },
+  "van-diemans-madam-butterfly": {
+    "name": "Madam Butterfly",
+    "brand": "Van Dieman's",
+    "price": 4
+  },
+  "van-diemans-standing-ovation": {
+    "name": "Standing Ovation",
+    "brand": "Van Dieman's",
+    "price": 4
   }
 }
