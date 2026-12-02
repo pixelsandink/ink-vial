@@ -5385,12 +5385,12 @@ const INKS = [
   {
     "id": "lennon-tool-bar-firament",
     "brand": "Lennon Tool Bar",
-    "name": "Firament",
+    "name": "Firmament",
     "colours": ["Green"],
     "colorPrimary": "#1a3a1a",
     "colorDark": "#0a1e0a",
     "tagline": "A deep, leafy green.",
-    "description": "Firament is a deep, leafy green. We've described it from our own swatch. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
+    "description": "Firmament is a deep, leafy green. We've described it from our own swatch. Lennon Tool Bar is a Taiwanese ink maker founded in 2014 in Tamsui, known for seasonal limited editions inspired by Taiwanese life. 30ml bottles.",
     "properties": {
       "shading": 3,
       "sheen": 0,
