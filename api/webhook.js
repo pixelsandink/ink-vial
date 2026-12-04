@@ -39,7 +39,12 @@ async function handleOrder(session, items) {
     const c = catalog[it.id] || {};
     return { label: (c.brand ? c.brand + ' ' : '') + (c.name || it.id), qty: it.qty || 1 };
   });
-  const totalVials = lines.reduce((n, l) => n + l.qty, 0);
+  // A pack counts as the vials inside it; accessories don't count (same rule as checkout).
+  const totalVials = items.reduce((n, it) => {
+    const c = catalog[it.id] || {};
+    if (c.type === 'accessory') return n;
+    return n + (it.qty || 1) * (c.components && c.components.length ? c.components.length : 1);
+  }, 0);
   const amount = session.amount_total != null ? '£' + (session.amount_total / 100).toFixed(2) : '';
   const email = (session.customer_details && session.customer_details.email) || session.customer_email || '';
   const name = (session.customer_details && session.customer_details.name) || '';
