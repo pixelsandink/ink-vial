@@ -11,6 +11,8 @@
 //     /api/admin-stock?key=YOUR_KEY&action=add&id=diamine-lady-grey&count=20
 //   Give a newly listed batch of inks (api/_new-inks.json) their opening stock:
 //     /api/admin-stock?key=YOUR_KEY&action=add-new
+//   Add a batch of restocks (api/_restock.json) on top of current counts, once only:
+//     /api/admin-stock?key=YOUR_KEY&action=restock
 
 const redis = require('./_redis');
 const seed = require('../stock-seed.json');
@@ -50,6 +52,29 @@ module.exports = async (req, res) => {
       }
       if (Object.keys(toSet).length) await redis.hset('inkvial:stock', toSet);
       return res.status(200).json({ ok: true, added: Object.keys(toSet).length, alreadyStocked: newIds.length - Object.keys(toSet).length });
+    }
+
+    if (action === 'restock') {
+      // One-off: adds each count in api/_restock.json on top of the ink's
+      // current stock. Each batch can only be applied once, so opening the
+      // link again (or refreshing) won't add the bottles twice.
+      const { batch, counts: adds } = require('./_restock.json');
+      const doneKey = 'inkvial:restock-done:' + batch;
+      const first = await redis.cmd(['SET', doneKey, new Date().toISOString(), 'NX']);
+      if (first !== 'OK') {
+        const when = await redis.get(doneKey);
+        return res.status(200).json({ ok: true, alreadyApplied: true, batch, appliedAt: when,
+          note: 'This restock was already added, so nothing was changed.' });
+      }
+      const counts = (await redis.hgetall('inkvial:stock')) || {};
+      const result = {};
+      for (const id of Object.keys(adds)) {
+        if (!seed.hasOwnProperty(id)) { result[id] = 'unknown ink, skipped'; continue; }
+        const n = parseInt(adds[id]);
+        if (counts[id] !== undefined) result[id] = await redis.hincrby('inkvial:stock', id, n);
+        else { const v = (seed[id] || 0) + n; await redis.hset('inkvial:stock', { [id]: v }); result[id] = v; }
+      }
+      return res.status(200).json({ ok: true, batch, restocked: Object.keys(result).length, stockNow: result });
     }
 
     if (action === 'set' || action === 'add') {

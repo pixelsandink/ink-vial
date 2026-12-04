@@ -15,8 +15,10 @@ their opening stock in one go:
 
 ## Restocks of inks already on the shop (38)
 
-Add these to the current count on `/stock` (the page sets an exact number, so add
-first), or use `/api/admin-stock?key=YOUR_KEY&action=add&id=INK-ID&count=N`.
+Easiest: open `/api/admin-stock?key=YOUR_KEY&action=restock` once. It adds every
+count below on top of the current stock (the list is in `api/_restock.json`) and
+only works once, so refreshing it won't add the bottles twice. Don't use it for any
+ink you've already topped up by hand on `/stock`.
 Vials per bottle use the usual rule of about 0.4 vials per ml.
 
 | Ink | Bottle | Add |
