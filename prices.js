@@ -32,6 +32,9 @@ function getInkPrice(ink) {
   // ── Platinum Carbon Black £2.00 ───────────────────────
   if (brand.includes('platinum')) return 2.00;
 
+  // ── Cult Pens x Diamine Deep Dark £1.00 ──
+  if (id.startsWith('cult-pens-diamine-deep-dark-')) return 1.00;
+
   // ── Cult Pens x Diamine exclusives: Autumn Tones shimmer (50ml) £1.00, others 75p ──
   if (brand.includes('cult pens')) return ink.shimmer === true ? 1.00 : 0.75;
 
@@ -152,7 +155,7 @@ function getInkPrice(ink) {
   // ── Laban £2.00 ───────────────────────────────────────
   if (brand.includes('laban')) return 2.00;
 
-  // ── Cult Pens x Diamine Deep Dark 75p ─────────────────
+  // ── Cult Pens x Diamine (fallback) 75p ─────────────────
   if (brand.includes('cult pens') || id.startsWith('cult-pens-diamine')) return 0.75;
 
   // ── Colorverse £1.00 ──────────────────────────────────

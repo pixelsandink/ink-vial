@@ -1631,27 +1631,27 @@
   "cult-pens-diamine-deep-dark-blue": {
     "name": "Deep Dark Blue",
     "brand": "Cult Pens x Diamine",
-    "price": 0.75
+    "price": 1
   },
   "cult-pens-diamine-deep-dark-brown": {
     "name": "Deep Dark Brown",
     "brand": "Cult Pens x Diamine",
-    "price": 0.75
+    "price": 1
   },
   "cult-pens-diamine-deep-dark-green": {
     "name": "Deep Dark Green",
     "brand": "Cult Pens x Diamine",
-    "price": 0.75
+    "price": 1
   },
   "cult-pens-diamine-deep-dark-orange": {
     "name": "Deep Dark Orange",
     "brand": "Cult Pens x Diamine",
-    "price": 0.75
+    "price": 1
   },
   "cult-pens-diamine-deep-dark-purple": {
     "name": "Deep Dark Purple",
     "brand": "Cult Pens x Diamine",
-    "price": 0.75
+    "price": 1
   },
   "kitty-inkpot-a-certain-forest": {
     "name": "A Certain Forest",
@@ -1740,7 +1740,7 @@
   "deep-dark-collection": {
     "name": "Diamine x Cult Pens Deep Dark",
     "brand": "Ink Vial",
-    "price": 3.25,
+    "price": 4.5,
     "components": [
       "cult-pens-diamine-deep-dark-blue",
       "cult-pens-diamine-deep-dark-brown",
