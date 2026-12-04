@@ -36,4 +36,4 @@ Vials per bottle use the usual rule of about 0.4 vials per ml.
 | Sailor Shikiori Yozakura | 20ml | +8 |
 | Kaweco Midnight Blue, Smokey Grey | 50ml | +20 each |
 | Laban Athena Grey, Aphrodite Pink | 50ml | +20 each |
-| Nagasawa Kobe Milk Chocolate, Strawberry Chocolate | 2 × 50ml | +44 each (or 22 per bottle as each is opened) |
+| Nagasawa Kobe Milk Chocolate, Strawberry Chocolate | 50ml (first of 2 bottles each) | +22 each now, +22 more when the second bottle is opened |
