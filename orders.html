@@ -136,6 +136,32 @@ function exportBrands(){
   const rows=Object.values(t).sort((x,y)=>x.mo.localeCompare(y.mo)||y.v-x.v);
   download('ink-vial-vials-by-brand',[['Month','Brand','Vials','Orders']].concat(rows.map(r=>[r.mo,r.b,r.v,r.o])));
 }
+// Royal Mail Click & Drop: one row per unshipped order. Newer orders keep the
+// address in parts (o.shipTo); older ones only have the joined "Name, line 1,
+// line 2, town, postcode, GB" text, which is split back up here.
+function shipParts(o){
+  if(o.shipTo&&o.shipTo.postcode) return o.shipTo;
+  const p=String(o.ship||'').split(',').map(x=>x.trim()).filter(Boolean);
+  if(p.length<4) return {name:o.name||'',line1:p.join(', '),line2:'',city:'',county:'',postcode:'',country:'GB'};
+  const country=p.pop(), postcode=p.pop(), city=p.pop(), name=p.shift()||o.name||'';
+  return {name,line1:p.shift()||'',line2:p.join(', '),city,county:'',postcode,country};
+}
+// Channel Islands and Isle of Man need their own codes so Click & Drop asks for customs details
+const crownDep=pc=>{ const m=String(pc||'').toUpperCase().match(/^(GY|JE|IM)\d/); return m?({GY:'GG',JE:'JE',IM:'IM'})[m[1]]:''; };
+function exportClickDrop(){
+  const todo=orders.filter(o=>!o.shipped);
+  if(!todo.length){ alert('No unshipped orders to export.'); return; }
+  const rows=[['Order reference','Order date','Full name','Address line 1','Address line 2','Town/City','County','Postcode','Country code',
+    'Email','Package size','Weight (g)','Contents','Quantity','Value (GBP)']];
+  todo.slice().reverse().forEach(o=>{
+    const a=shipParts(o), v=o.vials||vialsIn(o)||1;
+    const ref='IV-'+isoDay(o.at).replace(/-/g,'').slice(2)+'-'+String(o.session||'').slice(-5);
+    rows.push([ref,isoDay(o.at),a.name,a.line1,a.line2,a.city,a.county,a.postcode,crownDep(a.postcode)||(a.country||'GB').toUpperCase(),
+      o.email,'Large letter',Math.round(20+8*v),'Fountain pen ink samples, '+v+' x 2ml glass vials',v,
+      String(o.amount||'').replace(/[^0-9.]/g,'')]);
+  });
+  download('click-and-drop',rows);
+}
 
 async function load(){
   if(!KEY){gate();return;}
@@ -156,7 +182,7 @@ function render(){
 
   root.innerHTML='<h1>Orders</h1><p class="sub">'+orders.length+' total · '+toShip+' to ship · “Mark shipped & email” notifies the customer; “no email” just updates the status</p>'
     +'<div class="chips"><div class="chip"><b>'+orders.length+'</b>Total orders</div><div class="chip"><b style="color:var(--new)">'+toShip+'</b>To ship</div></div>'
-    +(orders.length?'<div class="exports"><span>Export (CSV):</span><button id="exOrders">All orders</button><button id="exItems">Everything sold</button><button id="exBrands">Vials by brand &amp; month</button></div>':'')
+    +(orders.length?'<div class="exports"><span>Export (CSV):</span><button id="exOrders">All orders</button><button id="exItems">Everything sold</button><button id="exBrands">Vials by brand &amp; month</button><button id="exCD">Click &amp; Drop (unshipped)</button></div>':'')
     +(()=>{ const top=topSellers(20); if(!top.length) return '';
         return '<details class="top"'+(topOpen?' open':'')+'><summary>Top 20 inks sold</summary>'
           +'<p class="note">Vials sold across all '+orders.length+' orders. Packs count towards each ink inside them; accessories are left out.</p>'
@@ -189,7 +215,7 @@ function render(){
   });
 
   document.getElementById('hideShipped').addEventListener('change',render);
-  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
+  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands],['exCD',exportClickDrop]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
   const topEl=document.querySelector('.top'); if(topEl) topEl.addEventListener('toggle',()=>{topOpen=topEl.open;});
   wrap.querySelectorAll('[data-ship]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship'),false)));
   wrap.querySelectorAll('[data-ship-quiet]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship-quiet'),false,true)));

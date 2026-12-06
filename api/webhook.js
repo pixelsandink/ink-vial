@@ -48,14 +48,19 @@ async function handleOrder(session, items) {
   const amount = session.amount_total != null ? '£' + (session.amount_total / 100).toFixed(2) : '';
   const email = (session.customer_details && session.customer_details.email) || session.customer_email || '';
   const name = (session.customer_details && session.customer_details.name) || '';
-  const ship = fmtAddress(session.shipping_details ||
+  const shipDetails = session.shipping_details ||
     (session.collected_information && session.collected_information.shipping_details) ||
-    session.customer_details);
+    session.customer_details;
+  const ship = fmtAddress(shipDetails);
+  // The same address split into parts, for exporting labels (e.g. Royal Mail Click & Drop)
+  const sa = (shipDetails && shipDetails.address) || {};
+  const shipTo = shipDetails ? { name: shipDetails.name || name, line1: sa.line1 || '', line2: sa.line2 || '',
+    city: sa.city || '', county: sa.state || '', postcode: sa.postal_code || '', country: sa.country || '' } : null;
 
   const record = {
     at: new Date().toISOString(),
     session: session.id,
-    amount, email, name, ship,
+    amount, email, name, ship, shipTo, vials: totalVials,
     items: lines.map(l => `${l.qty} x ${l.label}`),
     shipped: false, shippedAt: null, tracking: ''
   };
