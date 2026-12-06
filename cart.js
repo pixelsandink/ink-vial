@@ -36,9 +36,15 @@
   // both up from the catalogue (checkout uses the same file to charge postage).
   const packVials = {};
   const accessories = {};
+  const catPrice = {};   // catalogue price of every product
+  const packs = {};      // pack id -> { id, name, price, components }
   fetch('/catalog.json').then(r => r.json()).then(cat => {
     Object.keys(cat).forEach(id => {
-      if (cat[id].components) packVials[id] = cat[id].components.length;
+      catPrice[id] = cat[id].price;
+      if (cat[id].components) {
+        packVials[id] = cat[id].components.length;
+        packs[id] = { id, name: cat[id].name, price: cat[id].price, components: cat[id].components };
+      }
       if (cat[id].type === 'accessory') accessories[id] = true;
     });
     if (drawer.classList.contains('open')) render();
@@ -47,6 +53,62 @@
     if (accessories[i.id] || (!inkById[i.id] && i.image)) return s;
     return s + i.qty * (packVials[i.id] || 1);
   }, 0);
+  let stockStatus = null, stockAt = 0;
+  function loadStock() {
+    if (stockStatus && Date.now() - stockAt < 60000) return;
+    fetch('/api/stock').then(r => r.json()).then(d => {
+      stockStatus = (d && d.statuses) || {}; stockAt = Date.now();
+      if (drawer.classList.contains('open')) render();
+    }).catch(() => {});
+  }
+  const available = id => !!stockStatus && stockStatus[id] !== undefined && stockStatus[id] !== 'out';
+  const inCart = id => cart.find(c => c.id === id);
+
+  // Packs the customer has mostly (or entirely) put together from singles,
+  // where the pack works out cheaper than buying every ink in it singly.
+  function packSuggestions() {
+    const out = [];
+    Object.values(packs).forEach(p => {
+      if (inCart(p.id) || !available(p.id)) return;
+      const n = p.components.length;
+      const present = p.components.filter(inCart);
+      if (present.length < 3 || present.length * 2 < n) return;
+      const allSingles = p.components.reduce((s, id) => s + (catPrice[id] || 0), 0);
+      if (!(allSingles > p.price + 0.001)) return;
+      const presentSum = present.reduce((s, id) => s + (catPrice[id] || 0), 0);
+      const missing = p.components.filter(id => !inCart(id));
+      out.push({ p, n, present, missing, extra: p.price - presentSum,
+                 missingSum: allSingles - presentSum, save: allSingles - p.price });
+    });
+    return out;
+  }
+  function swapForPack(pid) {
+    const p = packs[pid]; if (!p) return;
+    p.components.forEach(id => {
+      const line = inCart(id); if (!line) return;
+      line.qty--; if (line.qty < 1) cart.splice(cart.indexOf(line), 1);
+    });
+    cart.push({ id: p.id, name: 'Ink Vial ' + p.name, brand: '', price: p.price, qty: 1 });
+    save(); render(); updateBadges();
+  }
+
+  // A couple of in-stock inks from brands already in the basket, priced to
+  // close the gap to free postage.
+  function postageSuggestions(remaining) {
+    if (!stockStatus) return [];
+    const brands = new Set(cart.map(c => inkById[c.id] && inkById[c.id].brand).filter(Boolean));
+    const pick = pool => pool
+      .filter(i => !inCart(i.id) && available(i.id) && catPrice[i.id])
+      .sort((a, b) => {
+        const pa = catPrice[a.id], pb = catPrice[b.id];
+        const ra = pa >= remaining - 0.001 ? 0 : 1, rb = pb >= remaining - 0.001 ? 0 : 1;
+        return ra - rb || Math.abs(pa - remaining) - Math.abs(pb - remaining);
+      }).filter((i, k, arr) => arr.findIndex(x => x.brand === i.brand) === k).slice(0, 2);
+    let picks = pick(inks.filter(i => brands.has(i.brand)));
+    if (picks.length < 2) picks = picks.concat(pick(inks.filter(i => !brands.has(i.brand)))).slice(0, 2);
+    return picks;
+  }
+
   const shippingCost = () => subtotal() >= FREE_SHIP_OVER ? 0
     : (vialCount() <= SMALL_ORDER_VIALS ? SHIPPING : SHIPPING_LARGE);
 
@@ -87,6 +149,19 @@
     .iv-ship-note.iv-ship-win{color:#2d7a3a;font-weight:700;}
     .iv-ship-bar{height:6px;border-radius:3px;background:#ede6f8;overflow:hidden;margin-bottom:8px;}
     .iv-ship-fill{height:100%;background:linear-gradient(90deg,#b09ad8,#8b68cc);border-radius:3px;transition:width .35s ease;}
+    .iv-cart-top{padding:14px 24px 4px;border-bottom:1px solid rgba(176,154,216,0.2);}
+    .iv-cart-top:empty{display:none;}
+    .iv-cart-top .iv-ship-note{margin-bottom:8px;}
+    .iv-sugg{display:flex;align-items:center;gap:10px;padding:8px 0;border-top:1px dashed rgba(176,154,216,0.35);}
+    .iv-sugg img{width:38px;height:38px;border-radius:8px;object-fit:cover;flex-shrink:0;}
+    .iv-sugg-info{flex:1;min-width:0;font-size:.78rem;line-height:1.25;color:#3d2458;}
+    .iv-sugg-info small{display:block;font-size:.6rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:rgba(61,36,88,0.45);}
+    .iv-sugg-add{flex-shrink:0;background:#ede6f8;color:#5c3a9a;border:none;border-radius:7px;padding:6px 10px;font-family:'Nunito',sans-serif;font-size:.72rem;font-weight:800;cursor:pointer;}
+    .iv-sugg-add:hover{background:#d4c4ee;}
+    .iv-pack{margin:14px 0 4px;padding:14px 14px 12px;border-radius:12px;background:#fff;border:1.5px solid #d4c4ee;box-shadow:0 2px 10px rgba(92,58,154,0.08);font-size:.82rem;line-height:1.45;color:#3d2458;}
+    .iv-pack b{color:#5c3a9a;}
+    .iv-pack-btn{display:block;width:100%;margin-top:10px;padding:10px;background:#5c3a9a;color:#fff;border:none;border-radius:8px;font-family:'Nunito',sans-serif;font-size:.78rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;cursor:pointer;}
+    .iv-pack-btn:hover{background:#8b68cc;}
     .iv-empty-btn{width:100%;margin-top:10px;padding:8px;background:none;border:none;cursor:pointer;font-family:'Nunito',sans-serif;font-size:.72rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:rgba(61,36,88,0.4);}
     .iv-empty-btn:hover{color:#c0405a;}
     .iv-gift{width:100%;margin:4px 0 10px;padding:10px 12px;border:1.5px solid #e2d8f2;border-radius:9px;font-family:'Nunito',sans-serif;font-size:.85rem;color:#3d2458;background:#fff;outline:none;}
@@ -112,6 +187,7 @@
       <h2>Your Basket</h2>
       <button class="iv-cart-close" aria-label="Close basket">&times;</button>
     </div>
+    <div class="iv-cart-top" id="iv-top"></div>
     <div class="iv-cart-body" id="iv-body"></div>
     <div class="iv-cart-foot" id="iv-foot"></div>
   `;
@@ -120,10 +196,11 @@
 
   const body = drawer.querySelector('#iv-body');
   const foot = drawer.querySelector('#iv-foot');
+  const top = drawer.querySelector('#iv-top');
   drawer.querySelector('.iv-cart-close').addEventListener('click', closeCart);
   overlay.addEventListener('click', closeCart);
 
-  function openCart() { render(); overlay.classList.add('open'); drawer.classList.add('open'); }
+  function openCart() { loadStock(); render(); overlay.classList.add('open'); drawer.classList.add('open'); }
   function closeCart() { overlay.classList.remove('open'); drawer.classList.remove('open'); }
 
   // ── Render ─────────────────────────────────────────────────
@@ -135,9 +212,19 @@
           <p>Your basket is empty.</p>
         </div>`;
       foot.innerHTML = `<button class="iv-checkout" disabled>Checkout</button>`;
+      top.innerHTML = '';
       return;
     }
-    body.innerHTML = cart.map((it, idx) => {
+    const shortName = id => (inkById[id] && inkById[id].name) || id;
+    const listNames = ids => ids.length <= 2 ? ids.map(shortName).join(' and ')
+      : ids.slice(0, -1).map(shortName).join(', ') + ' and ' + shortName(ids[ids.length - 1]);
+    const packCards = packSuggestions().map(s => s.missing.length === 0
+      ? `<div class="iv-pack">🎁 You've got all ${s.n} inks in the <b>${s.p.name}</b> set. Swap them for the set and <b>save ${money(s.save)}</b>.
+           <button class="iv-pack-btn" data-act="swap" data-pack="${s.p.id}">Swap for the set - ${money(s.p.price)}</button></div>`
+      : `<div class="iv-pack">🎁 You've got ${s.present.length} of the ${s.n} inks in the <b>${s.p.name}</b> set. Switch to the set and you'll also get ${listNames(s.missing)}
+           for <b>${s.extra > 0.004 ? money(s.extra) + ' more' : 'no extra cost'}</b>${s.extra > 0.004 ? ` (instead of ${money(s.missingSum)} on ${s.missing.length === 1 ? 'its' : 'their'} own)` : ''}.
+           <button class="iv-pack-btn" data-act="swap" data-pack="${s.p.id}">Switch to the set - save ${money(s.save)}</button></div>`).join('');
+    body.innerHTML = packCards + cart.map((it, idx) => {
       const ink = inkById[it.id];
       const img = (ink && ink.image) || it.image;
       const thumb = img
@@ -176,10 +263,16 @@
       const pct = Math.min(100, (sub / FREE_SHIP_OVER) * 100);
       nudge = `<div class="iv-ship-bar"><div class="iv-ship-fill" style="width:${pct}%"></div></div>
                <div class="iv-ship-note">Spend <strong>${money(remaining)}</strong> more for free UK shipping</div>`;
+      if (remaining <= 10) {
+        nudge += postageSuggestions(remaining).map(i => `
+          <div class="iv-sugg">${i.image ? `<img src="${i.image}" alt="" />` : ''}
+            <div class="iv-sugg-info"><small>${i.brand}</small>${i.name} · ${money(catPrice[i.id])}</div>
+            <button class="iv-sugg-add" data-act="add" data-id="${i.id}">+ Add</button></div>`).join('');
+      }
     }
+    top.innerHTML = nudge;
 
     foot.innerHTML = `
-      ${nudge}
       <div class="iv-row"><span>Subtotal (${itemCount()} item${itemCount()!==1?'s':''})</span><span>${money(sub)}</span></div>
       <div class="iv-row"><span>Royal Mail Tracked 48</span><span>${freeShip ? '<strong style="color:#2d7a3a">FREE</strong>' : money(ship)}</span></div>
       <div class="iv-row total"><span>Total</span><span>${money(total)}</span></div>
@@ -197,7 +290,20 @@
   }
 
   // delegated qty / remove inside drawer
+  function suggestionClick(e) {
+    const btn = e.target.closest('button[data-act]');
+    if (!btn) return false;
+    if (btn.dataset.act === 'swap') { swapForPack(btn.dataset.pack); return true; }
+    if (btn.dataset.act === 'add') {
+      const ink = inkById[btn.dataset.id]; if (!ink) return true;
+      addItem({ id: ink.id, name: ink.name, brand: ink.brand, price: catPrice[ink.id], qty: 1 });
+      return true;
+    }
+    return false;
+  }
+  top.addEventListener('click', suggestionClick);
   body.addEventListener('click', (e) => {
+    if (suggestionClick(e)) return;
     const btn = e.target.closest('button[data-act]');
     if (!btn) return;
     const i = +btn.dataset.i;
