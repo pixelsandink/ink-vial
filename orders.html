@@ -151,14 +151,16 @@ const crownDep=pc=>{ const m=String(pc||'').toUpperCase().match(/^(GY|JE|IM)\d/)
 function exportClickDrop(){
   const todo=orders.filter(o=>!o.shipped);
   if(!todo.length){ alert('No unshipped orders to export.'); return; }
-  const rows=[['Order reference','Order date','Full name','Address line 1','Address line 2','Town/City','County','Postcode','Country code',
-    'Email','Package size','Weight (g)','Contents','Quantity','Value (GBP)']];
+  // Headings use Click & Drop's own field names so its importer can match them
+  const rows=[['Order reference','Order date','First name','Last name','Address line 1','Address line 2','City','County','Postcode','Country code',
+    'Email address','Package size','Weight (kg)','Contents','Quantity','Value']];
   todo.slice().reverse().forEach(o=>{
     const a=shipParts(o), v=o.vials||vialsIn(o)||1;
     const ref='IV-'+isoDay(o.at).replace(/-/g,'').slice(2)+'-'+String(o.session||'').slice(-5);
-    rows.push([ref,isoDay(o.at),a.name,a.line1,a.line2,a.city,a.county,a.postcode,crownDep(a.postcode)||(a.country||'GB').toUpperCase(),
-      o.email,'Large letter',Math.round(20+8*v),'Fountain pen ink samples, '+v+' x 2ml glass vials',v,
-      String(o.amount||'').replace(/[^0-9.]/g,'')]);
+    const nm=String(a.name||'').trim(), sp=nm.indexOf(' ');
+    rows.push([ref,isoDay(o.at),sp>0?nm.slice(0,sp):nm,sp>0?nm.slice(sp+1):'',a.line1,a.line2,a.city,a.county,a.postcode,
+      crownDep(a.postcode)||(a.country||'GB').toUpperCase(),o.email,'Large letter',((20+8*v)/1000).toFixed(3),
+      'Fountain pen ink samples, '+v+' x 2ml glass vials',v,String(o.amount||'').replace(/[^0-9.]/g,'')]);
   });
   download('click-and-drop',rows);
 }
