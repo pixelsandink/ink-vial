@@ -442,41 +442,6 @@ const INKS = [
     "stock": 26
   },
   {
-    "id": "colorverse-mystic-mountain",
-    "shimmer": true,
-    "brand": "Colorverse",
-    "name": "Mystic Mountain",
-    "colours": ["Blue"],
-    "colorPrimary": "#4a5a9a",
-    "colorDark": "#2a3a7a",
-    "tagline": "A dusky cornflower blue with pink shimmer.",
-    "description": "Mystic Mountain (No. 89) is from Colorverse's 'Eye on the Universe' series - a dusky cornflower blue with pink shimmer. It's wet and smooth, shading from blue to grey. Shake well before filling. Colorverse inks are made in South Korea.",
-    "properties": {
-      "shading": 4,
-      "sheen": 0,
-      "dryTime": "Slow (20–30 sec)",
-      "waterResistance": "Low",
-      "lubrication": "Very well-lubricated",
-      "bestOn": "White paper"
-    },
-    "tastingNotes": [
-      {
-        "title": "On smooth paper",
-        "body": "Blue-to-grey shading with pink shimmer."
-      },
-      {
-        "title": "On textured paper",
-        "body": "Softer on textured paper, with less shimmer."
-      },
-      {
-        "title": "Nib behaviour",
-        "body": "Wet and smooth; can look light in fine nibs. Give it time to dry."
-      }
-    ],
-    "image": "images/colorverse-mystic-mountain.jpg",
-    "stock": 26
-  },
-  {
     "id": "colorverse-pillars-of-creation",
     "sheen": true,
     "brand": "Colorverse",
