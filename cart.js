@@ -203,6 +203,16 @@
   function openCart() { loadStock(); render(); overlay.classList.add('open'); drawer.classList.add('open'); }
   function closeCart() { overlay.classList.remove('open'); drawer.classList.remove('open'); }
 
+  // Christmas closing notice in the basket. Shows until the end of 2026, then disappears by itself.
+  function holidayNote() {
+    const now = new Date();
+    if (now >= new Date('2027-01-01T00:00:00')) return '';
+    const msg = now < new Date('2026-12-17T00:00:00')
+      ? '🎄 <b>Last day for orders is Wednesday 16 December.</b> The shop is then closed until the new year.'
+      : '🎄 <b>The shop is closed for Christmas.</b> Orders placed now will be filled and posted in the new year.';
+    return `<div style="margin:4px 0 10px;padding:10px 12px;border-radius:9px;background:#f3eefb;border:1.5px solid #d4c4ee;font-size:.8rem;line-height:1.45;color:#3d2458;">${msg}</div>`;
+  }
+
   // ── Render ─────────────────────────────────────────────────
   function render() {
     if (!cart.length) {
@@ -277,6 +287,7 @@
       <div class="iv-row"><span>Royal Mail Tracked 48</span><span>${freeShip ? '<strong style="color:#2d7a3a">FREE</strong>' : money(ship)}</span></div>
       <div class="iv-row total"><span>Total</span><span>${money(total)}</span></div>
       <input class="iv-gift" id="iv-gift" type="text" placeholder="Gift certificate or promo code" autocomplete="off" />
+      ${holidayNote()}
       <button class="iv-checkout" id="iv-checkout">Checkout - ${money(total)}</button>
       <button class="iv-empty-btn" id="iv-empty">Empty basket</button>
     `;
