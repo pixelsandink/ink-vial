@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ink Vial | Closed for Christmas</title>
+  <meta name="description" content="Ink Vial is closed for Christmas and will reopen in the new year." />
+  <meta name="robots" content="noindex" />
+  <link rel="icon" href="inkvial-logo-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&family=Pacifico&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #faf3e8; --purple-deep: #3d2458; --purple-dark: #5c3a9a; --purple-mid: #8b68cc;
+      --lavender-light: #d4c4ee; --lavender-pale: #ede6f8; --text: #3d2458; --muted: rgba(61,36,88,0.6);
+    }
+    body { font-family: 'Nunito', sans-serif; background: var(--bg); color: var(--text); line-height: 1.6;
+      min-height: 100vh; display: flex; flex-direction: column; }
+    .blobs { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    .blob { position: absolute; border-radius: 50%; filter: blur(80px); opacity: 0.14; }
+    .blob-1 { width: 520px; height: 520px; background: #c4b0e4; top: -12%; left: -12%; }
+    .blob-2 { width: 380px; height: 380px; background: #f5a0b0; bottom: -12%; right: -6%; }
+
+    .top { position: relative; z-index: 1; background: var(--purple-deep); color: #f0e8d8; text-align: center;
+      font-size: 0.8rem; font-weight: 700; letter-spacing: 0.02em; padding: 9px 16px; }
+
+    header { position: relative; z-index: 1; display: flex; justify-content: center; padding: 28px 16px 0; }
+    .logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .logo img { height: 54px; width: auto; }
+    .logo span { font-family: 'Pacifico', cursive; font-size: 1.6rem; color: var(--purple-dark); }
+
+    main { position: relative; z-index: 1; flex: 1; display: flex; align-items: center; justify-content: center; padding: 32px 16px 48px; }
+    .card { width: 100%; max-width: 640px; background: #fff; border: 1px solid rgba(176,154,216,0.3); border-radius: 22px;
+      box-shadow: 0 10px 40px rgba(92,58,154,0.10); padding: 44px 36px 36px; text-align: center; }
+    .tag { display: inline-block; background: var(--lavender-pale); color: var(--purple-dark); font-size: 0.72rem; font-weight: 800;
+      letter-spacing: 0.12em; text-transform: uppercase; padding: 6px 14px; border-radius: 999px; margin-bottom: 18px; }
+    h1 { font-family: 'Playfair Display', serif; font-size: clamp(2rem, 6vw, 2.8rem); line-height: 1.15; color: var(--purple-deep); margin-bottom: 14px; }
+    h1 em { font-style: italic; font-weight: 400; color: var(--purple-mid); }
+    .lead { font-size: 1.05rem; color: var(--text); margin-bottom: 26px; }
+
+    .vials { display: flex; justify-content: center; gap: 12px; margin: 0 auto 28px; flex-wrap: wrap; }
+    .vials span { width: 44px; height: 44px; border-radius: 50%; border: 3px solid #fff;
+      box-shadow: 0 3px 10px rgba(61,36,88,0.18); }
+
+    .info { text-align: left; background: #fbf8ff; border: 1.5px solid var(--lavender-light); border-radius: 14px; padding: 18px 20px; margin-bottom: 26px; }
+    .info p { font-size: 0.93rem; margin: 0; }
+    .info p + p { margin-top: 10px; }
+    .info b { color: var(--purple-dark); }
+
+    .sign { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1.1rem; color: var(--purple-dark); margin-bottom: 24px; }
+
+    .links { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+    .btn { display: inline-flex; align-items: center; padding: 11px 22px; border-radius: 9px; font-size: 0.8rem; font-weight: 800;
+      letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; transition: background .2s; }
+    .btn-primary { background: var(--purple-dark); color: #fff; }
+    .btn-primary:hover { background: var(--purple-mid); }
+    .btn-ghost { background: var(--lavender-pale); color: var(--purple-dark); }
+    .btn-ghost:hover { background: var(--lavender-light); }
+
+    footer { position: relative; z-index: 1; text-align: center; font-size: 0.75rem; color: var(--muted); padding: 0 16px 28px; }
+    footer a { color: var(--muted); }
+
+    @media (max-width: 520px) {
+      .card { padding: 34px 20px 28px; border-radius: 18px; }
+      .vials span { width: 36px; height: 36px; }
+      .logo img { height: 44px; }
+      .logo span { font-size: 1.35rem; }
+    }
+  </style>
+</head>
+<body>
+  <div class="blobs"><div class="blob blob-1"></div><div class="blob blob-2"></div></div>
+
+  <div class="top">🎄 Closed for Christmas · Back in the new year</div>
+
+  <header>
+    <a class="logo" href="/"><img src="inkvial-logo-icon.png" alt="Ink Vial" /><span>Ink Vial</span></a>
+  </header>
+
+  <main>
+    <div class="card">
+      <div class="tag">Shop closed</div>
+      <h1>We're closed for <em>Christmas</em></h1>
+      <p class="lead">We're taking a little break to rest, refill the ink bottles and spend time with family. The shop will reopen in the new year.</p>
+
+      <div class="vials" aria-hidden="true">
+        <span style="background:radial-gradient(circle at 35% 30%,#dd233a,#c91c21)"></span>
+        <span style="background:radial-gradient(circle at 35% 30%,#125631,#163b23)"></span>
+        <span style="background:radial-gradient(circle at 35% 30%,#e08a3c,#b12c1d)"></span>
+        <span style="background:radial-gradient(circle at 35% 30%,#aa4756,#9a3b40)"></span>
+        <span style="background:radial-gradient(circle at 35% 30%,#2a5a2a,#1a3a1a)"></span>
+        <span style="background:radial-gradient(circle at 35% 30%,#c9a24a,#8f6a1e)"></span>
+      </div>
+
+      <div class="info">
+        <p><b>Ordered by Wednesday 16 December?</b> Don't worry, your order will be filled and posted as normal.</p>
+        <p><b>Have a question?</b> Email us at <a href="mailto:hello@inkvial.co.uk">hello@inkvial.co.uk</a>. We'll reply as soon as we can, but it may be after the break.</p>
+      </div>
+
+      <p class="sign">Thank you for all your support this year. Merry Christmas! 💜</p>
+
+      <div class="links">
+        <a class="btn btn-primary" href="mailto:hello@inkvial.co.uk">Email us</a>
+        <a class="btn btn-ghost" href="/faq">FAQ</a>
+        <a class="btn btn-ghost" href="/about">About us</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>© Ink Vial, a trading name of Pixels and Ink Ltd · <a href="/terms">Terms</a> · <a href="/privacy">Privacy</a> · <a href="/returns">Returns</a></footer>
+</body>
+</html>
