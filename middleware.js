@@ -38,11 +38,35 @@ const REOPENS = Date.parse('2027-01-01T00:00:00Z');
 const CLOSED_PAGES = ['/', '/index', '/index.html', '/shop', '/shop.html', '/product', '/product.html',
   '/packs', '/packs.html', '/accessories', '/accessories.html', '/how-it-works', '/how-it-works.html'];
 
-export default function middleware(request) {
+// Owner's private link: open any page with ?preview=YOUR_ADMIN_KEY (the same key
+// as the stock/orders pages) and this browser can see the shop while it's closed.
+async function ownerToken() {
+  const key = process.env.ADMIN_KEY;
+  if (!key) return null;
+  const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode('iv-owner-preview:' + key));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+}
+
+export default async function middleware(request) {
   const url = new URL(request.url);
   const now = Date.now();
   if (now >= CLOSED_FROM && now < REOPENS) {
-    if (CLOSED_PAGES.includes(url.pathname)) return Response.redirect(url.origin + '/closed', 307);
+    if (CLOSED_PAGES.includes(url.pathname)) {
+      const token = await ownerToken();
+      const preview = url.searchParams.get('preview');
+      if (token && preview && preview === process.env.ADMIN_KEY) {
+        // Remember this browser, then reload the page without the key in the address bar
+        url.searchParams.delete('preview');
+        return new Response(null, { status: 307, headers: {
+          Location: url.toString(),
+          'Set-Cookie': `iv_owner=${token}; Path=/; Max-Age=${60 * 60 * 24 * 30}; HttpOnly; Secure; SameSite=Lax`
+        } });
+      }
+      const cookie = request.headers.get('cookie') || '';
+      const isOwner = token && cookie.split(';').some(c => c.trim() === 'iv_owner=' + token);
+      if (!isOwner) return Response.redirect(url.origin + '/closed', 307);
+      return;   // owner: show the real page
+    }
   } else if (now >= REOPENS && (url.pathname === '/closed' || url.pathname === '/closed.html')) {
     return Response.redirect(url.origin + '/', 307);   // reopened: send anyone on the old page back to the shop
   }
