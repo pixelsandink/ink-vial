@@ -203,13 +203,17 @@
   function openCart() { loadStock(); render(); overlay.classList.add('open'); drawer.classList.add('open'); }
   function closeCart() { overlay.classList.remove('open'); drawer.classList.remove('open'); }
 
-  // Christmas closing notice in the basket. Shows until the end of 2026, then disappears by itself.
+  // Christmas closure. Last orders Wednesday 16 December; checkout is switched off
+  // from 17 December until the shop reopens (the server blocks it too).
+  const CLOSED_FROM = new Date('2026-12-17T00:00:00Z');
+  const REOPENS = new Date('2027-01-01T00:00:00Z');
+  function shopClosed() { const n = new Date(); return n >= CLOSED_FROM && n < REOPENS; }
   function holidayNote() {
     const now = new Date();
-    if (now >= new Date('2027-01-01T00:00:00')) return '';
-    const msg = now < new Date('2026-12-17T00:00:00')
+    if (now >= REOPENS) return '';
+    const msg = now < CLOSED_FROM
       ? '🎄 <b>Last day for orders is Wednesday 16 December.</b> The shop is then closed until the new year.'
-      : '🎄 <b>The shop is closed for Christmas.</b> Orders placed now will be filled and posted in the new year.';
+      : "🎄 <b>The shop is closed for Christmas.</b> We're not taking orders until the new year. Your basket will be saved, so you can check out when we reopen.";
     return `<div style="margin:4px 0 10px;padding:10px 12px;border-radius:9px;background:#f3eefb;border:1.5px solid #d4c4ee;font-size:.8rem;line-height:1.45;color:#3d2458;">${msg}</div>`;
   }
 
@@ -288,7 +292,9 @@
       <div class="iv-row total"><span>Total</span><span>${money(total)}</span></div>
       <input class="iv-gift" id="iv-gift" type="text" placeholder="Gift certificate or promo code" autocomplete="off" />
       ${holidayNote()}
-      <button class="iv-checkout" id="iv-checkout">Checkout - ${money(total)}</button>
+      ${shopClosed()
+        ? '<button class="iv-checkout" id="iv-checkout" disabled>Closed until the new year</button>'
+        : `<button class="iv-checkout" id="iv-checkout">Checkout - ${money(total)}</button>`}
       <button class="iv-empty-btn" id="iv-empty">Empty basket</button>
     `;
     const gift = foot.querySelector('#iv-gift');
@@ -364,7 +370,7 @@
 
   // ── Checkout - Stripe in production, email fallback locally ──
   async function checkout() {
-    if (!cart.length) return;
+    if (!cart.length || shopClosed()) return;
     const btn = document.getElementById('iv-checkout');
     if (btn) { btn.disabled = true; btn.textContent = 'Taking you to checkout…'; }
     try {

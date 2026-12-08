@@ -14,6 +14,11 @@ const SHIPPING_LARGE_PENCE = 350;
 const SMALL_ORDER_VIALS = 20;
 const FREE_SHIP_OVER = 40;      // free over £40 subtotal
 
+// Christmas closure: no new orders from 17 December until the shop reopens.
+// (UK is on GMT in December, so these UTC times are UK midnight.)
+const CLOSED_FROM = new Date('2026-12-17T00:00:00Z');
+const REOPENS = new Date('2027-01-01T00:00:00Z');
+
 // crypto for a short order token (used to hand the order to the webhook)
 const crypto = require('crypto');
 
@@ -21,6 +26,11 @@ module.exports = async (req, res) => {
   if (req.method !== 'POST') {
     res.setHeader('Allow', 'POST');
     return res.status(405).json({ error: 'Method not allowed' });
+  }
+
+  const now = new Date();
+  if (now >= CLOSED_FROM && now < REOPENS) {
+    return res.status(403).json({ error: "Sorry, the shop is closed for Christmas and we're not taking orders until the new year. Your basket will be saved, so you can check out when we reopen." });
   }
 
   const key = process.env.STRIPE_SECRET_KEY;
