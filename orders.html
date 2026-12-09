@@ -53,6 +53,10 @@
   .exports{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 18px;font-size:0.8rem;font-weight:700;color:var(--muted);}
   .exports button{background:var(--surface);color:var(--purple-dark);border:1.5px solid var(--lavender-light);border-radius:8px;padding:8px 12px;font-weight:800;font-size:0.8rem;cursor:pointer;font-family:'Nunito',sans-serif;}
   .exports button:hover{background:var(--lavender-pale);}
+  .toship{background:var(--surface);border:1px solid var(--border);border-left:4px solid var(--new);border-radius:14px;padding:14px 18px;margin:0 0 18px;}
+  .toship h2{font-size:0.95rem;font-weight:800;color:var(--purple-deep);margin-bottom:2px;}
+  .toship .note{font-size:0.78rem;color:var(--muted);margin-bottom:10px;}
+  .toship .exports{margin:0;}
   .resend{font-size:0.75rem;color:var(--muted);text-decoration:underline;cursor:pointer;background:none;border:none;margin-left:8px;}
   .gate{max-width:380px;margin:60px auto;text-align:center;background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:32px 28px;}
   .gate input{width:100%;margin:14px 0;border:1.5px solid var(--lavender-light);border-radius:8px;padding:10px;font-family:'Nunito',sans-serif;}
@@ -146,6 +150,53 @@ function shipParts(o){
   const country=p.pop(), postcode=p.pop(), city=p.pop(), name=p.shift()||o.name||'';
   return {name,line1:p.shift()||'',line2:p.join(', '),city,county:'',postcode,country};
 }
+// Short reference printed on labels and slips, e.g. IV-261209-a1B2c
+const orderRef=o=>'IV-'+isoDay(o.at).replace(/-/g,'').slice(2)+'-'+String(o.session||'').slice(-5);
+const unshipped=()=>orders.filter(o=>!o.shipped).slice().reverse(); // oldest first, the order to pack them in
+const oneLineAddr=a=>[a.line1,a.line2,a.city,a.county,a.postcode].filter(Boolean).join(', ');
+
+// ── To ship ──────────────────────────────────────────────
+// Packing list: one row per ink (packs split into their inks) for every unshipped order
+function exportPacking(){
+  const todo=unshipped(); if(!todo.length){ alert('No unshipped orders to export.'); return; }
+  const rows=[['Order reference','Order date','Customer','Email','Ship to','Postcode','Brand','Item','Qty','From pack','Type','Order vials','Order total']];
+  todo.forEach(o=>{ const a=shipParts(o), v=o.vials||vialsIn(o);
+    orderLines(o).forEach(l=>rows.push([orderRef(o),isoDay(o.at),a.name||o.name,o.email,oneLineAddr(a),a.postcode,l.brand,l.name,l.qty,l.pack,
+      l.accessory?'Accessory':(l.pack?'Pack ink':'Ink'),v,o.amount])); });
+  download('ink-vial-packing-list',rows);
+}
+// Pick list: totals per item across all unshipped orders, for pulling stock in one go
+function exportPick(){
+  const todo=unshipped(); if(!todo.length){ alert('No unshipped orders to export.'); return; }
+  const t={};
+  todo.forEach(o=>orderLines(o).forEach(l=>{ const r=t[l.label]=t[l.label]||{brand:l.brand,name:l.name,acc:l.accessory,qty:0,refs:[]};
+    r.qty+=l.qty; if(r.refs.indexOf(orderRef(o))<0) r.refs.push(orderRef(o)); }));
+  const list=Object.values(t).sort((a,b)=>a.acc-b.acc||String(a.brand).localeCompare(b.brand)||String(a.name).localeCompare(b.name));
+  download('ink-vial-pick-list',[['Brand','Item','Type','Qty','Orders','Order references']]
+    .concat(list.map(r=>[r.brand,r.name,r.acc?'Accessory':'Ink',r.qty,r.refs.length,r.refs.join('; ')])));
+}
+// Printable packing slips: one per order, with the address and a tick box per item
+function printSlips(){
+  const todo=unshipped(); if(!todo.length){ alert('No unshipped orders to print.'); return; }
+  const slips=todo.map(o=>{ const a=shipParts(o);
+    const addr=[a.name||o.name,a.line1,a.line2,a.city,a.county,a.postcode,(a.country&&a.country!=='GB')?a.country:''].filter(Boolean).map(esc).join('<br>');
+    const lines=orderLines(o).map(l=>'<tr><td class="tick">☐</td><td class="q">'+l.qty+' ×</td><td>'+esc(l.label)
+      +(l.pack?' <span class="m">('+esc(l.pack)+')</span>':'')+'</td></tr>').join('');
+    return '<section><div class="hd"><b>'+esc(orderRef(o))+'</b><span>'+esc(fmtDate(o.at))+' · '+esc(o.amount||'')+'</span></div>'
+      +'<div class="addr">'+addr+'</div>'+(o.email?'<div class="m">'+esc(o.email)+'</div>':'')
+      +'<table>'+lines+'</table><div class="m">'+(o.vials||vialsIn(o))+' vial(s)</div></section>';
+  }).join('');
+  const w=window.open('','_blank'); if(!w){ alert('Please allow pop-ups to print packing slips.'); return; }
+  w.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Packing slips '+isoDay(new Date().toISOString())+'</title><style>'
+    +'body{font-family:Nunito,Arial,sans-serif;color:#222;margin:20px;}section{border:1px solid #bbb;border-radius:8px;padding:14px 16px;margin-bottom:14px;page-break-inside:avoid;}'
+    +'.hd{display:flex;justify-content:space-between;gap:10px;font-size:0.9rem;margin-bottom:8px;}.addr{font-size:1.05rem;line-height:1.35;margin-bottom:4px;}'
+    +'table{border-collapse:collapse;margin:8px 0;font-size:0.95rem;}td{padding:3px 6px 3px 0;vertical-align:top;}.tick{font-size:1.1rem;}.q{white-space:nowrap;font-weight:700;}'
+    +'.m{color:#666;font-size:0.82rem;}@media print{body{margin:0;}}</style></head><body>'
+    +'<h2 style="font-size:1rem;margin-bottom:12px;">'+todo.length+' order(s) to ship</h2>'+slips
+    +'<script>window.onload=function(){window.print();}<\/script></body></html>');
+  w.document.close();
+}
+
 // Channel Islands and Isle of Man need their own codes so Click & Drop asks for customs details
 const crownDep=pc=>{ const m=String(pc||'').toUpperCase().match(/^(GY|JE|IM)\d/); return m?({GY:'GG',JE:'JE',IM:'IM'})[m[1]]:''; };
 function exportClickDrop(){
@@ -156,7 +207,7 @@ function exportClickDrop(){
     'Email address','Package size','Weight (kg)','Contents','Quantity','Value']];
   todo.slice().reverse().forEach(o=>{
     const a=shipParts(o), v=o.vials||vialsIn(o)||1;
-    const ref='IV-'+isoDay(o.at).replace(/-/g,'').slice(2)+'-'+String(o.session||'').slice(-5);
+    const ref=orderRef(o);
     const nm=String(a.name||'').trim(), sp=nm.indexOf(' ');
     rows.push([ref,isoDay(o.at),sp>0?nm.slice(0,sp):nm,sp>0?nm.slice(sp+1):'',a.line1,a.line2,a.city,a.county,a.postcode,
       crownDep(a.postcode)||(a.country||'GB').toUpperCase(),o.email,'Large letter',((20+8*v)/1000).toFixed(3),
@@ -184,7 +235,10 @@ function render(){
 
   root.innerHTML='<h1>Orders</h1><p class="sub">'+orders.length+' total · '+toShip+' to ship · “Mark shipped & email” notifies the customer; “no email” just updates the status</p>'
     +'<div class="chips"><div class="chip"><b>'+orders.length+'</b>Total orders</div><div class="chip"><b style="color:var(--new)">'+toShip+'</b>To ship</div></div>'
-    +(orders.length?'<div class="exports"><span>Export (CSV):</span><button id="exOrders">All orders</button><button id="exItems">Everything sold</button><button id="exBrands">Vials by brand &amp; month</button><button id="exCD">Click &amp; Drop (unshipped)</button></div>':'')
+    +(orders.length?'<div class="exports"><span>Export (CSV):</span><button id="exOrders">All orders</button><button id="exItems">Everything sold</button><button id="exBrands">Vials by brand &amp; month</button></div>':'')
+    +(toShip?'<div class="toship"><h2>To ship ('+toShip+')</h2><p class="note">Downloads cover unshipped orders only, oldest first. Packs are split into the inks inside them.</p>'
+      +'<div class="exports"><button id="exPack">Packing list (CSV)</button><button id="exPick">Pick list (CSV)</button>'
+      +'<button id="prSlips">Print packing slips</button><button id="exCD">Click &amp; Drop (CSV)</button></div></div>':'')
     +(()=>{ const top=topSellers(20); if(!top.length) return '';
         return '<details class="top"'+(topOpen?' open':'')+'><summary>Top 20 inks sold</summary>'
           +'<p class="note">Vials sold across all '+orders.length+' orders. Packs count towards each ink inside them; accessories are left out.</p>'
@@ -217,7 +271,7 @@ function render(){
   });
 
   document.getElementById('hideShipped').addEventListener('change',render);
-  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands],['exCD',exportClickDrop]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
+  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands],['exCD',exportClickDrop],['exPack',exportPacking],['exPick',exportPick],['prSlips',printSlips]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
   const topEl=document.querySelector('.top'); if(topEl) topEl.addEventListener('toggle',()=>{topOpen=topEl.open;});
   wrap.querySelectorAll('[data-ship]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship'),false)));
   wrap.querySelectorAll('[data-ship-quiet]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship-quiet'),false,true)));
