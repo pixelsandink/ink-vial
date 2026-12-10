@@ -6,12 +6,12 @@ and move it off this list.
 
 ## Waiting for swatches
 
-Nothing right now. The 62 inks from the November orders (Cult Pens, Art From The
-Heart, Pure Pens and Nagasawa Kobe) were swatched and added to the shop on
-30 November 2026. They're listed in `api/_new-inks.json` so they can be given
-their opening stock in one go:
+- **Cult Pens x Diamine Deep Dark Red**: vial labels printed (10 December 2026). Once
+  swatched, add it to the shop at £1.00 like the other Deep Darks, and add it to the
+  Deep Dark Collection pack.
 
-`/api/admin-stock?key=YOUR_KEY&action=add-new`
+The 62 inks from the November orders (Cult Pens, Art From The Heart, Pure Pens and
+Nagasawa Kobe) were swatched and added to the shop on 30 November 2026.
 
 ## Restocks
 
