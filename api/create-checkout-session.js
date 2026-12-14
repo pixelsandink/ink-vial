@@ -14,9 +14,9 @@ const SHIPPING_LARGE_PENCE = 350;
 const SMALL_ORDER_VIALS = 20;
 const FREE_SHIP_OVER = 40;      // free over £40 subtotal
 
-// Christmas closure: no new orders from 17 December until the shop reopens.
+// Christmas closure: no new orders from 19 December until the shop reopens.
 // (UK is on GMT in December, so these UTC times are UK midnight.)
-const CLOSED_FROM = new Date('2026-12-17T00:00:00Z');
+const CLOSED_FROM = new Date('2026-12-19T00:00:00Z');
 const REOPENS = new Date('2027-01-01T00:00:00Z');
 
 // crypto for a short order token (used to hand the order to the webhook)

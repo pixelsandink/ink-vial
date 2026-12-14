@@ -203,17 +203,18 @@
   function openCart() { loadStock(); render(); overlay.classList.add('open'); drawer.classList.add('open'); }
   function closeCart() { overlay.classList.remove('open'); drawer.classList.remove('open'); }
 
-  // Christmas closure. Last orders Wednesday 16 December; checkout is switched off
-  // from 17 December until the shop reopens (the server blocks it too).
-  const CLOSED_FROM = new Date('2026-12-17T00:00:00Z');
+  // Christmas closure. Last orders Friday 18 December; checkout is switched off
+  // from 19 December until the new year (the server blocks it too). The shop stays
+  // open to browse and fill a basket.
+  const CLOSED_FROM = new Date('2026-12-19T00:00:00Z');
   const REOPENS = new Date('2027-01-01T00:00:00Z');
   function shopClosed() { const n = new Date(); return n >= CLOSED_FROM && n < REOPENS; }
   function holidayNote() {
     const now = new Date();
     if (now >= REOPENS) return '';
     const msg = now < CLOSED_FROM
-      ? '🎄 <b>Last day for orders is Wednesday 16 December.</b> The shop is then closed until the new year.'
-      : "🎄 <b>The shop is closed for Christmas.</b> We're not taking orders until the new year. Your basket will be saved, so you can check out when we reopen.";
+      ? "🎄 <b>Last orders Friday 18 December.</b> After that we're closed until the new year, but you can still browse and fill your basket."
+      : "🎄 <b>We're closed for Christmas.</b> Keep adding to your basket. It'll be saved here, ready to check out when we reopen in the new year.";
     return `<div style="margin:4px 0 10px;padding:10px 12px;border-radius:9px;background:#f3eefb;border:1.5px solid #d4c4ee;font-size:.8rem;line-height:1.45;color:#3d2458;">${msg}</div>`;
   }
 
