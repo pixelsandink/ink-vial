@@ -175,6 +175,57 @@ function exportPick(){
   download('ink-vial-pick-list',[['Brand','Item','Type','Qty','Orders','Order references']]
     .concat(list.map(r=>[r.brand,r.name,r.acc?'Accessory':'Ink',r.qty,r.refs.length,r.refs.join('; ')])));
 }
+// Printable A4 pick list: page 1 is every ink to fill (by brand, tick boxes,
+// which orders need it); then one section per order with sets grouped together.
+function printPickList(){
+  const todo=unshipped(); if(!todo.length){ alert('No unshipped orders to print.'); return; }
+  const t={}, num={};
+  todo.forEach((o,i)=>{ num[o.session]=i+1;
+    orderLines(o).forEach(l=>{ const r=t[l.label]=t[l.label]||{brand:l.brand,name:l.name,acc:l.accessory,qty:0,ords:[]};
+      r.qty+=l.qty; if(r.ords.indexOf(i+1)<0) r.ords.push(i+1); }); });
+  const all=Object.values(t).sort((a,b)=>a.acc-b.acc||String(a.brand).localeCompare(b.brand)||String(a.name).localeCompare(b.name));
+  const inks=all.filter(r=>!r.acc), accs=all.filter(r=>r.acc);
+  const vials=inks.reduce((n,r)=>n+r.qty,0);
+  const box='<span class="bx"></span>';
+  const row=r=>'<tr'+(r.qty>1?' class="multi"':'')+'><td>'+box+'</td><td class="br">'+esc(r.brand||'')+'</td><td>'+esc(r.name)+'</td><td class="n">'+r.qty+'</td><td class="o">'+r.ords.join(', ')+'</td></tr>';
+  const fill='<table class="fill"><thead><tr><th></th><th>Brand</th><th>Ink</th><th class="n">Vials</th><th>Order</th></tr></thead><tbody>'
+    +inks.map(row).join('')+'<tr class="tot"><td></td><td></td><td>Total</td><td class="n">'+vials+'</td><td></td></tr></tbody></table>'
+    +(accs.length?'<h3>Also pick</h3><table class="fill"><tbody>'+accs.map(row).join('')+'</tbody></table>':'');
+  const per=todo.map(o=>{ const a=shipParts(o), ls=orderLines(o);
+    const packs={}, singles=[], extras=[];
+    ls.forEach(l=>{ if(l.pack) (packs[l.pack]=packs[l.pack]||[]).push(l); else if(l.accessory) extras.push(l); else singles.push(l); });
+    const item=(l,ind)=>'<li'+(ind?' class="in"':'')+'>'+box+esc(l.label)+(l.qty>1?' <b>×'+l.qty+'</b>':'')+'</li>';
+    let li='';
+    Object.keys(packs).forEach(p=>{ const q=packs[p][0].qty;
+      li+='<li class="set">'+box+'<b>'+esc(p)+' set</b>'+(q>1?' <b>×'+q+'</b>':'')+' <span class="m">('+packs[p].length+' vials)</span></li>'+packs[p].map(l=>item(l,true)).join(''); });
+    if(singles.length&&Object.keys(packs).length) li+='<li class="lbl">Singles</li>';
+    li+=singles.map(l=>item(l)).join('');
+    li+=extras.map(l=>'<li>'+box+'<b>'+esc(l.label)+'</b>'+(l.qty>1?' <b>×'+l.qty+'</b>':'')+' <span class="m">(accessory)</span></li>').join('');
+    const addr=[a.name||o.name,a.line1,a.line2,a.city,a.postcode,(a.country&&a.country!=='GB')?a.country:''].filter(Boolean).map(esc).join(', ');
+    return '<section><div class="hd"><b>Order '+num[o.session]+' · '+esc(a.name||o.name||'')+'</b><span>'+esc(orderRef(o))+' · '+(o.vials||vialsIn(o))+' vials · '+esc(o.amount||'')+'</span></div>'
+      +'<div class="addr">'+addr+'</div><ul class="'+(ls.length>8?'cols':'')+'">'+li+'</ul>'
+      +'<div class="chk">'+box+'Labels on vials &nbsp; '+box+'Envelope labelled &nbsp; '+box+'Marked shipped with tracking</div></section>';
+  }).join('');
+  const day=new Date().toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'});
+  const w=window.open('','_blank'); if(!w){ alert('Please allow pop-ups to print the pick list.'); return; }
+  w.document.write('<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Packing list '+isoDay(new Date().toISOString())+'</title>'
+    +'<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pacifico&display=swap" rel="stylesheet">'
+    +'<style>@page{size:A4;margin:14mm 16mm;}*{box-sizing:border-box;}body{font-family:Nunito,Arial,sans-serif;color:#3d2458;margin:0;font-size:10pt;}'
+    +'h1{font-family:Pacifico,cursive;font-weight:400;font-size:24pt;margin:0;}.sub{color:#7a6f88;font-size:11pt;margin:2px 0 14px;}'
+    +'h2{font-size:12pt;color:#5c3a9a;margin:0 0 6px;}h3{font-size:11pt;color:#5c3a9a;margin:14px 0 4px;}'
+    +'table.fill{width:100%;border-collapse:collapse;}table.fill th{background:#f4effa;text-align:left;color:#5c3a9a;border-bottom:1.5px solid #5c3a9a;padding:3px 5px;}'
+    +'table.fill td{border-bottom:0.5px solid #d9cfe6;padding:2.5px 5px;vertical-align:middle;}td.br,td.o{color:#7a6f88;}table.fill td:first-child{width:8mm;}td.br{width:42mm;}.n{text-align:center;width:14mm;}td.o{width:22mm;}'
+    +'tr.multi td{font-weight:800;}tr.tot td{font-weight:800;border-top:1.5px solid #5c3a9a;border-bottom:none;}'
+    +'.bx{display:inline-block;width:3.2mm;height:3.2mm;border:1px solid #3d2458;border-radius:1px;margin-right:6px;vertical-align:-1px;}'
+    +'.pb{page-break-before:always;}section{page-break-inside:avoid;margin-bottom:6mm;}.hd{display:flex;justify-content:space-between;gap:10px;background:#f4effa;padding:5px 8px;font-size:12pt;}'
+    +'.hd span{color:#7a6f88;font-size:10pt;}.addr{color:#7a6f88;margin:4px 2px 4px;}ul{list-style:none;padding:0 2px;margin:4px 0;}ul.cols{columns:2;column-gap:8mm;}'
+    +'li{margin:1.5px 0;break-inside:avoid;}li.in{padding-left:6mm;}li.set{margin-top:3px;}li.lbl{color:#5c3a9a;font-weight:800;margin-top:3px;}.m{color:#7a6f88;}'
+    +'.chk{color:#7a6f88;font-size:9pt;margin-top:4px;}</style></head><body>'
+    +'<h1>Packing list</h1><div class="sub">'+day+' · '+todo.length+' order'+(todo.length>1?'s':'')+' · '+vials+' vials</div>'
+    +'<h2>1. Fill list</h2>'+fill+'<div class="pb"></div><h2>2. Pack each order</h2>'+per
+    +'<script>window.onload=function(){(document.fonts?document.fonts.ready:Promise.resolve()).then(function(){window.print();});}<\/script></body></html>');
+  w.document.close();
+}
 // Printable packing slips: one per order, with the address and a tick box per item
 function printSlips(){
   const todo=unshipped(); if(!todo.length){ alert('No unshipped orders to print.'); return; }
@@ -237,7 +288,7 @@ function render(){
     +'<div class="chips"><div class="chip"><b>'+orders.length+'</b>Total orders</div><div class="chip"><b style="color:var(--new)">'+toShip+'</b>To ship</div></div>'
     +(orders.length?'<div class="exports"><span>Export (CSV):</span><button id="exOrders">All orders</button><button id="exItems">Everything sold</button><button id="exBrands">Vials by brand &amp; month</button></div>':'')
     +(toShip?'<div class="toship"><h2>To ship ('+toShip+')</h2><p class="note">Downloads cover unshipped orders only, oldest first. Packs are split into the inks inside them.</p>'
-      +'<div class="exports"><button id="exPack">Packing list (CSV)</button><button id="exPick">Pick list (CSV)</button>'
+      +'<div class="exports"><button id="exPack">Packing list (CSV)</button><button id="prPick">Print pick list (A4)</button><button id="exPick">Pick list (CSV)</button>'
       +'<button id="prSlips">Print packing slips</button><button id="exCD">Click &amp; Drop (CSV)</button></div></div>':'')
     +(()=>{ const top=topSellers(20); if(!top.length) return '';
         return '<details class="top"'+(topOpen?' open':'')+'><summary>Top 20 inks sold</summary>'
@@ -271,7 +322,7 @@ function render(){
   });
 
   document.getElementById('hideShipped').addEventListener('change',render);
-  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands],['exCD',exportClickDrop],['exPack',exportPacking],['exPick',exportPick],['prSlips',printSlips]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
+  [['exOrders',exportOrders],['exItems',exportItems],['exBrands',exportBrands],['exCD',exportClickDrop],['exPack',exportPacking],['exPick',exportPick],['prSlips',printSlips],['prPick',printPickList]].forEach(([id,fn])=>{ const b=document.getElementById(id); if(b) b.addEventListener('click',fn); });
   const topEl=document.querySelector('.top'); if(topEl) topEl.addEventListener('toggle',()=>{topOpen=topEl.open;});
   wrap.querySelectorAll('[data-ship]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship'),false)));
   wrap.querySelectorAll('[data-ship-quiet]').forEach(b=>b.addEventListener('click',()=>ship(b.getAttribute('data-ship-quiet'),false,true)));
