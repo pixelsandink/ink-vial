@@ -4,6 +4,18 @@ Bottles that are bought but not yet fully on the website. When a bottle arrives,
 add it to the shop (`inks.js`, `catalog.json`, `stock-seed.json`, plus an image)
 and move it off this list.
 
+## Swatched, ready to add
+
+- **Kitty Inkpot** (7 inks, swatched 23 December 2026). Add at £3.00 like the other
+  Kitty Inkpots. Colours from the swatch card:
+  - The Confectioner's Journal Whispers: dark smoky grey-teal
+  - The Dew-Gathering Cat Witch: dusty blue-grey with a pink-mauve edge
+  - Custard Cheese Soft Sourdough: dusty lilac-grey with gold shimmer and a purple halo
+  - Cloud Steam Jar: teal that shades to brown, with shimmer
+  - Moonlight Selling Fox Merchant: muted teal-green with a brown halo
+  - Lemon Melon Soufflé: fresh light green
+  - The Wanderer's Time Letters: dusky raspberry-rose red
+
 ## Waiting for swatches
 
 - **Cult Pens x Diamine Deep Dark Red**: vial labels printed (10 December 2026). Once
