@@ -130,8 +130,8 @@ function getInkPrice(ink) {
   // ── Birmingham Pen Company £3.00 ──────────────────────
   if (brand.includes('birmingham')) return 3.00;
 
-  // ── Robert Oster £2.75 ────────────────────────────────
-  if (brand.includes('robert oster')) return 2.75;
+  // ── Robert Oster £2.50 ────────────────────────────────
+  if (brand.includes('robert oster')) return 2.50;
 
   // ── J.Herbin (standard) £2.50 ─────────────────────────
   if (brand.includes('j.herbin') || brand.includes('jherbin') ||
